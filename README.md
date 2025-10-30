@@ -14,7 +14,7 @@ Our team collaboratively designed, developed, and deployed this full-stack web a
 |------------------|----------------------|---------------|
 |Samrath Singh     | SamrathSingh04       | Project Leader  |
 |Macguire Reilley  | MacguireR            | Project Manager   |
-|Mahimna Patel     |                      | Communication Leader    |
+|Mahimna Patel     | Mahimna Patel        | Communication Leader    |
 |Owen Kabrhel      |                      | GitHub Captain |
 
 ---
