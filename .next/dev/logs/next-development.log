@@ -1,0 +1,203 @@
+[00:00:01.619] Server  LOG     
+[00:00:01.619] Server  LOG        We detected TypeScript in your project and created a tsconfig.json file for you.
+[00:00:01.699] Server  LOG      ✓ Ready in 1496ms
+[00:00:09.325] Server  ERROR    ⨯ Error: The default export is not a React Component in "/page"
+[00:00:09.486] Server  ERROR    ⨯ Error: The default export is not a React Component in "/page"
+[00:00:10.276] Browser ERROR   uncaughtError: Error: The default export is not a React Component in "/page"
+[00:01:46.944] Server  LOG      ✓ Compiled in 83ms
+[00:02:37.457] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:59.018] Server  LOG      ✓ Compiled in 279ms
+[00:03:59.309] Server  ERROR    ⨯ Error: The default export is not a React Component in "/layout"
+[00:03:59.457] Server  ERROR    ⨯ Error: The default export is not a React Component in "/layout"
+[00:04:01.606] Browser ERROR   uncaughtError: Error: The default export is not a React Component in "/layout"
+[00:04:03.845] Server  ERROR    ⨯ ./Documents/group-project-moms/src/app/layout.tsx:2:1
+Module not found: Can't resolve './globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "./globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:04:04.797] Browser ERROR   ./Documents/group-project-moms/src/app/layout.tsx:2:1
+Module not found: Can't resolve './globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "./globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+https://nextjs.org/docs/messages/module-not-found
+[00:04:14.593] Server  LOG      ✓ Compiled in 47ms
+[00:04:14.884] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:40.824] Server  LOG      ✓ Compiled in 22ms
+[00:04:44.578] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:40:59.791] Browser ERROR   ./Documents/group-project-moms/src/app/page.tsx:3:10
+Ecmascript file had an error
+  1 | import Nav from "./components/nav-bar";
+  2 |
+> 3 | import { usePathname } from "next/navigation";
+    |          ^^^^^^^^^^^
+  4 |
+  5 | export default function Home() {
+  6 |     const pathName = usePathname();
+
+You're importing a component that needs `usePathname`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:41:17.954] Server  LOG      ✓ Compiled in 103ms
+[00:46:05.447] Server  ERROR    ⨯ ./Documents/group-project-moms/src/app/layout.tsx:2:1
+Module not found: Can't resolve './globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "./globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:46:05.452] Server  ERROR    ⨯ ./Documents/group-project-moms/src/app/layout.tsx:2:1
+Module not found: Can't resolve './globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "./globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:46:05.452] Server  ERROR    ⨯ ./Documents/group-project-moms/src/app/layout.tsx:2:1
+Module not found: Can't resolve './globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "./globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:46:05.453] Server  ERROR    ⨯ ./Documents/group-project-moms/src/app/layout.tsx:2:1
+Module not found: Can't resolve './globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "./globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:46:05.453] Server  ERROR    ⨯ ./Documents/group-project-moms/src/app/layout.tsx:2:1
+Module not found: Can't resolve './globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "./globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:46:06.348] Browser ERROR   ./Documents/group-project-moms/src/app/layout.tsx:2:1
+Module not found: Can't resolve './globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "./globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+https://nextjs.org/docs/messages/module-not-found
+[00:47:07.119] Server  LOG      ✓ Compiled in 155ms
+[00:47:07.656] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:47:19.934] Server  LOG      ✓ Compiled in 11ms
+[00:47:26.109] Server  LOG      ✓ Compiled in 9ms
+[00:47:37.847] Server  LOG      ✓ Compiled in 7ms
+[00:47:49.096] Server  LOG      ✓ Compiled in 23ms
+[00:47:55.071] Server  LOG      ✓ Compiled in 4ms
+[00:47:58.051] Server  LOG      ✓ Compiled in 3ms
+[00:48:01.011] Server  LOG      ✓ Compiled in 2ms
+[00:48:03.558] Server  LOG      ✓ Compiled in 8ms
+[00:48:06.908] Server  LOG      ✓ Compiled in 6ms
+[00:48:10.443] Server  LOG      ✓ Compiled in 8ms
+[00:48:17.359] Server  LOG      ✓ Compiled in 13ms
+[00:48:24.520] Server  LOG      ✓ Compiled in 6ms
+[00:48:27.648] Server  LOG      ✓ Compiled in 3ms
+[00:48:32.425] Server  LOG      ✓ Compiled in 16ms
+[00:48:35.289] Server  LOG      ✓ Compiled in 4ms
+[00:48:40.801] Server  LOG      ✓ Compiled in 2ms
+[00:48:43.468] Server  LOG      ✓ Compiled in 4ms
+[00:48:45.849] Server  LOG      ✓ Compiled in 2ms
+[00:48:48.566] Server  LOG      ✓ Compiled in 2ms
+[00:48:51.540] Server  LOG      ✓ Compiled in 19ms
+[00:48:54.805] Server  LOG      ✓ Compiled in 3ms
+[00:49:13.497] Server  LOG      ✓ Compiled in 22ms
+[00:49:29.689] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:50:09.643] Server  LOG      ✓ Compiled in 10ms
+[00:50:32.900] Server  LOG      ✓ Compiled in 30ms
+[00:51:14.633] Server  LOG      ✓ Compiled in 78ms
+[00:51:19.272] Server  LOG      ✓ Compiled in 29ms
+[00:51:44.858] Server  LOG      ✓ Compiled in 27ms
+[00:53:21.619] Browser ERROR   uncaughtError: Error: ./Documents/group-project-moms/src/app/item-view/page.tsx:1:10
+Ecmascript file had an error
+> 1 | import { usePathname } from "next/navigation";
+    |          ^^^^^^^^^^^
+  2 | import Nav from "../components/nav-bar";
+  3 |
+  4 | export default function ItemView() {
+
+You're importing a component that needs `usePathname`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+
+
+
+
+[00:53:21.786] Browser ERROR   ./Documents/group-project-moms/src/app/item-view/page.tsx:1:10
+Ecmascript file had an error
+> 1 | import { usePathname } from "next/navigation";
+    |          ^^^^^^^^^^^
+  2 | import Nav from "../components/nav-bar";
+  3 |
+  4 | export default function ItemView() {
+
+You're importing a component that needs `usePathname`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:53:21.786] Browser ERROR   ./Documents/group-project-moms/src/app/item-view/page.tsx:1:10
+Ecmascript file had an error
+> 1 | import { usePathname } from "next/navigation";
+    |          ^^^^^^^^^^^
+  2 | import Nav from "../components/nav-bar";
+  3 |
+  4 | export default function ItemView() {
+
+You're importing a component that needs `usePathname`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[00:53:34.827] Server  LOG      ✓ Compiled in 75ms
+[00:53:35.020] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
