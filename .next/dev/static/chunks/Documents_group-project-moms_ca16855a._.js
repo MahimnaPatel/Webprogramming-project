@@ -16,6 +16,10 @@ const pages = [
         link: "/"
     },
     {
+        visibleName: "Login",
+        link: "/unauthenticated"
+    },
+    {
         visibleName: "Item View",
         link: "/item-view"
     },
@@ -33,22 +37,22 @@ function Nav({ currentPage }) {
                         children: page.visibleName
                     }, void 0, false, {
                         fileName: "[project]/Documents/group-project-moms/src/app/components/nav-bar.tsx",
-                        lineNumber: 25,
+                        lineNumber: 26,
                         columnNumber: 15
                     }, this)
                 }, page.visibleName, false, {
                     fileName: "[project]/Documents/group-project-moms/src/app/components/nav-bar.tsx",
-                    lineNumber: 24,
+                    lineNumber: 25,
                     columnNumber: 13
                 }, this))
         }, void 0, false, {
             fileName: "[project]/Documents/group-project-moms/src/app/components/nav-bar.tsx",
-            lineNumber: 21,
+            lineNumber: 22,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/Documents/group-project-moms/src/app/components/nav-bar.tsx",
-        lineNumber: 20,
+        lineNumber: 21,
         columnNumber: 5
     }, this);
 }

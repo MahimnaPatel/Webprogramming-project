@@ -20,3 +20,33 @@ nav {
     background-color: black;
     padding: 0.01;
 }
+
+.logInPanel {
+  background-color: rgba(128, 128, 128, 0.75);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 18;
+  flex-direction: column;
+  gap: 10px;
+  border-radius: 10;
+}
+
+.loginPanelContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.loginTextBoxContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12;
+}
+
+.bg-black {
+  background-color: darkblue;
+}
