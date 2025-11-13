@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/Documents/group-project-moms/css/nav.css"],"sourcesContent":["nav ul {\n  display: flex;                 \n  justify-content: space-around;\n  align-items: center;\n  list-style: none;\n}\n\nnav a {\n    color: white;\n    text-decoration: none;\n}\n\nnav a:hover {\n  color: lightgray;\n}\n\nnav {\n    background-color: black;\n    padding: 0.01;\n}"],"names":[],"mappings":"AAAA;;;;;;;AAOA;;;;;AAKA;;;;AAIA"}}]
+}

@@ -1,26 +1,3 @@
-/* Nav ---------- */
-
-nav ul {
-  display: flex;                 
-  justify-content: space-around;
-  align-items: center;
-  list-style: none;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-}
-
-nav a:hover {
-  color: lightgray;
-}
-
-nav {
-    background-color: black;
-    padding: 0.01;
-}
-
 .logInPanel {
   background-color: rgba(128, 128, 128, 0.75);
   display: flex;

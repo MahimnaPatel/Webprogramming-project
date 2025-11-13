@@ -1,209 +1,120 @@
-[00:00:01.393] Server  LOG      ✓ Ready in 1245ms
-[00:06:27.685] Server  ERROR    ⨯ ./src/app/layout.tsx:2:1
-Module not found: Can't resolve '../../globals.css'
-  1 | import type { Metadata } from "next";
-> 2 | import "../../globals.css";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  3 |
-  4 | export const metadata: Metadata = {
-  5 |   title: "Resume",
+[00:00:00.690] Server  LOG      ✓ Ready in 465ms
+[00:00:03.523] Server  ERROR    ⨯ ./Documents/group-project-moms/src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemView.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemView.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
 
 
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:06:27.687] Server  ERROR    ⨯ ./src/app/layout.tsx:2:1
-Module not found: Can't resolve '../../globals.css'
+
+./Documents/group-project-moms/src/app/layout.tsx:3:1
+Module not found: Can't resolve '../../css/nav.css'
   1 | import type { Metadata } from "next";
-> 2 | import "../../globals.css";
+  2 | import "../../css/globals.css";
+> 3 | import "../../css/nav.css";
     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  3 |
-  4 | export const metadata: Metadata = {
-  5 |   title: "Resume",
+  4 | import "../../css/itemView.css";
+  5 | import "../../css/formView.css";
+  6 |
 
 
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:06:27.693] Server  ERROR    ⨯ ./src/app/layout.tsx:2:1
-Module not found: Can't resolve '../../globals.css'
-  1 | import type { Metadata } from "next";
-> 2 | import "../../globals.css";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  3 |
-  4 | export const metadata: Metadata = {
-  5 |   title: "Resume",
+[00:00:04.124] Browser ERROR   uncaughtError: Error: ./Documents/group-project-moms/src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemView.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemView.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
 
 
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:06:27.694] Server  ERROR    ⨯ ./src/app/layout.tsx:2:1
-Module not found: Can't resolve '../../globals.css'
+[00:00:04.292] Browser ERROR   ./Documents/group-project-moms/src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemView.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemView.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:04.292] Browser ERROR   ./Documents/group-project-moms/src/app/layout.tsx:3:1
+Module not found: Can't resolve '../../css/nav.css'
   1 | import type { Metadata } from "next";
-> 2 | import "../../globals.css";
+  2 | import "../../css/globals.css";
+> 3 | import "../../css/nav.css";
     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  3 |
-  4 | export const metadata: Metadata = {
-  5 |   title: "Resume",
+  4 | import "../../css/itemView.css";
+  5 | import "../../css/formView.css";
+  6 |
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:04.471] Browser ERROR   ./Documents/group-project-moms/src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemView.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemView.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:04.471] Browser ERROR   ./Documents/group-project-moms/src/app/layout.tsx:3:1
+Module not found: Can't resolve '../../css/nav.css'
+  1 | import type { Metadata } from "next";
+  2 | import "../../css/globals.css";
+> 3 | import "../../css/nav.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import "../../css/itemView.css";
+  5 | import "../../css/formView.css";
+  6 |
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:13.390] Server  ERROR    ⨯ ./Documents/group-project-moms/src/app/layout.tsx:3:1
+Module not found: Can't resolve '../../css/nav.css'
+  1 | import type { Metadata } from "next";
+  2 | import "../../css/globals.css";
+> 3 | import "../../css/nav.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import "../../css/itemPage.css";
+  5 | import "../../css/formView.css";
+  6 |
 
 
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:06:27.702] Server  ERROR    ⨯ ./src/app/layout.tsx:2:1
-Module not found: Can't resolve '../../globals.css'
+[00:00:13.542] Browser ERROR   ./Documents/group-project-moms/src/app/layout.tsx:3:1
+Module not found: Can't resolve '../../css/nav.css'
   1 | import type { Metadata } from "next";
-> 2 | import "../../globals.css";
+  2 | import "../../css/globals.css";
+> 3 | import "../../css/nav.css";
     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  3 |
-  4 | export const metadata: Metadata = {
-  5 |   title: "Resume",
-
-
+  4 | import "../../css/itemPage.css";
+  5 | import "../../css/formView.css";
+  6 |
 
 https://nextjs.org/docs/messages/module-not-found
-
-
-[00:06:27.703] Server  ERROR    ⨯ ./src/app/layout.tsx:2:1
-Module not found: Can't resolve '../../globals.css'
-  1 | import type { Metadata } from "next";
-> 2 | import "../../globals.css";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  3 |
-  4 | export const metadata: Metadata = {
-  5 |   title: "Resume",
-
-
-
-https://nextjs.org/docs/messages/module-not-found
-
-
-[00:06:27.703] Server  ERROR    ⨯ ./src/app/layout.tsx:2:1
-Module not found: Can't resolve '../../globals.css'
-  1 | import type { Metadata } from "next";
-> 2 | import "../../globals.css";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  3 |
-  4 | export const metadata: Metadata = {
-  5 |   title: "Resume",
-
-
-
-https://nextjs.org/docs/messages/module-not-found
-
-
-[00:06:27.709] Server  LOG      ✓ Compiled in 106ms
-[00:07:38.524] Browser ERROR   ./src/app/layout.tsx:2:1
-Module not found: Can't resolve '../../globals.css'
-  1 | import type { Metadata } from "next";
-> 2 | import "../../globals.css";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  3 |
-  4 | export const metadata: Metadata = {
-  5 |   title: "Resume",
-
-https://nextjs.org/docs/messages/module-not-found
-[00:07:50.545] Server  ERROR    ⨯ ./src/app/layout.tsx:2:1
-Module not found: Can't resolve '../../globals.css'
-  1 | import type { Metadata } from "next";
-> 2 | import "../../globals.css";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  3 |
-  4 | export const metadata: Metadata = {
-  5 |   title: "Resume",
-
-
-
-https://nextjs.org/docs/messages/module-not-found
-
-
-[00:07:50.672] Browser ERROR   ./src/app/layout.tsx:2:1
-Module not found: Can't resolve '../../globals.css'
-  1 | import type { Metadata } from "next";
-> 2 | import "../../globals.css";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  3 |
-  4 | export const metadata: Metadata = {
-  5 |   title: "Resume",
-
-https://nextjs.org/docs/messages/module-not-found
-[00:07:51.063] Browser ERROR   ./src/app/layout.tsx:2:1
-Module not found: Can't resolve '../../globals.css'
-  1 | import type { Metadata } from "next";
-> 2 | import "../../globals.css";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  3 |
-  4 | export const metadata: Metadata = {
-  5 |   title: "Resume",
-
-https://nextjs.org/docs/messages/module-not-found
-[00:07:51.149] Browser ERROR   uncaughtError: Error: ./src/app/layout.tsx:2:1
-Module not found: Can't resolve '../../globals.css'
-  1 | import type { Metadata } from "next";
-> 2 | import "../../globals.css";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  3 |
-  4 | export const metadata: Metadata = {
-  5 |   title: "Resume",
-
-
-
-https://nextjs.org/docs/messages/module-not-found
-
-
-[00:07:51.309] Browser ERROR   ./src/app/layout.tsx:2:1
-Module not found: Can't resolve '../../globals.css'
-  1 | import type { Metadata } from "next";
-> 2 | import "../../globals.css";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  3 |
-  4 | export const metadata: Metadata = {
-  5 |   title: "Resume",
-
-https://nextjs.org/docs/messages/module-not-found
-[00:07:51.309] Browser ERROR   ./src/app/layout.tsx:2:1
-Module not found: Can't resolve '../../globals.css'
-  1 | import type { Metadata } from "next";
-> 2 | import "../../globals.css";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  3 |
-  4 | export const metadata: Metadata = {
-  5 |   title: "Resume",
-
-https://nextjs.org/docs/messages/module-not-found
-[00:07:51.309] Browser ERROR   ./src/app/layout.tsx:2:1
-Module not found: Can't resolve '../../globals.css'
-  1 | import type { Metadata } from "next";
-> 2 | import "../../globals.css";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  3 |
-  4 | export const metadata: Metadata = {
-  5 |   title: "Resume",
-
-https://nextjs.org/docs/messages/module-not-found
-[00:07:51.309] Browser ERROR   ./src/app/layout.tsx:2:1
-Module not found: Can't resolve '../../globals.css'
-  1 | import type { Metadata } from "next";
-> 2 | import "../../globals.css";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  3 |
-  4 | export const metadata: Metadata = {
-  5 |   title: "Resume",
-
-https://nextjs.org/docs/messages/module-not-found
-[00:07:51.309] Browser ERROR   ./src/app/layout.tsx:2:1
-Module not found: Can't resolve '../../globals.css'
-  1 | import type { Metadata } from "next";
-> 2 | import "../../globals.css";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  3 |
-  4 | export const metadata: Metadata = {
-  5 |   title: "Resume",
-
-https://nextjs.org/docs/messages/module-not-found
-[00:08:14.724] Server  LOG      ✓ Compiled in 59ms
+[00:00:20.846] Server  LOG      ✓ Compiled in 41ms
+[00:00:21.260] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:44.981] Server  LOG      ✓ Compiled in 20ms
