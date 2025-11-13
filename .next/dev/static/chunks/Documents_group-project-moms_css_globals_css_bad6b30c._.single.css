@@ -1,0 +1,32 @@
+/* [project]/Documents/group-project-moms/css/globals.css [app-client] (css) */
+.logInPanel {
+  background-color: #808080bf;
+  border-radius: 10px;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  gap: 10px;
+  padding: 18px;
+  display: flex;
+}
+
+.loginPanelContainer {
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+}
+
+.loginTextBoxContainer {
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  display: flex;
+}
+
+.bg-black {
+  background-color: #00008b;
+}
+
+/*# sourceMappingURL=Documents_group-project-moms_css_globals_css_bad6b30c._.single.css.map*/

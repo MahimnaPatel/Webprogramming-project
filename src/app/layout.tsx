@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import "../../css/globals.css";
+import "../../css/nav.css";
+import "../../css/itemPage.css";
+import "../../css/formView.css";
 
 export const metadata: Metadata = {
   title: "Resume",
