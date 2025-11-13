@@ -1,44 +1,209 @@
-[00:00:00.770] Server  LOG      ✓ Ready in 529ms
-[00:00:04.744] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:02:48.480] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:03:01.117] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:03:36.646] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:04:06.467] Server  LOG      ✓ Compiled in 37ms
-[00:04:09.500] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:04:18.363] Server  LOG      ✓ Compiled in 19ms
-[00:04:25.612] Server  LOG      ✓ Compiled in 23ms
-[00:06:12.655] Server  LOG      ✓ Compiled in 20ms
-[00:06:18.467] Server  LOG      ✓ Compiled in 9ms
-[00:06:21.785] Server  LOG      ✓ Compiled in 14ms
-[00:06:25.423] Server  LOG      ✓ Compiled in 13ms
-[00:06:34.128] Server  LOG      ✓ Compiled in 5ms
-[00:06:37.539] Server  LOG      ✓ Compiled in 2ms
-[00:06:40.702] Server  LOG      ✓ Compiled in 10ms
-[00:06:48.430] Server  LOG      ✓ Compiled in 5ms
-[00:06:52.155] Server  LOG      ✓ Compiled in 7ms
-[00:06:57.150] Server  LOG      ✓ Compiled in 3ms
-[00:08:06.665] Server  LOG      ✓ Compiled in 104ms
-[00:09:05.966] Server  LOG      ✓ Compiled in 16ms
-[00:09:13.159] Server  LOG      ✓ Compiled in 16ms
-[00:09:56.493] Server  LOG      ✓ Compiled in 60ms
-[00:10:28.190] Server  LOG      ✓ Compiled in 22ms
-[00:10:35.637] Server  LOG      ✓ Compiled in 19ms
-[00:10:43.245] Server  LOG      ✓ Compiled in 26ms
-[00:10:49.886] Server  LOG      ✓ Compiled in 21ms
-[00:11:11.282] Server  LOG      ✓ Compiled in 18ms
-[00:11:15.644] Server  LOG      ✓ Compiled in 11ms
-[00:11:29.080] Server  LOG      ✓ Compiled in 5ms
-[00:12:12.207] Server  LOG      ✓ Compiled in 27ms
-[00:12:27.288] Server  LOG      ✓ Compiled in 6ms
-[00:12:45.605] Server  LOG      ✓ Compiled in 17ms
-[00:13:24.794] Server  LOG      ✓ Compiled in 22ms
-[00:13:32.118] Server  LOG      ✓ Compiled in 18ms
-[00:13:40.215] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:14:26.180] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:14:53.106] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:15:11.384] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:15:57.645] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:16:02.127] Server  LOG      ✓ Compiled in 12ms
-[00:16:06.808] Server  LOG      ✓ Compiled in 28ms
-[00:16:48.459] Server  LOG      ✓ Compiled in 17ms
-[00:16:55.646] Server  LOG      ✓ Compiled in 35ms
+[00:00:01.393] Server  LOG      ✓ Ready in 1245ms
+[00:06:27.685] Server  ERROR    ⨯ ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '../../globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "../../globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:27.687] Server  ERROR    ⨯ ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '../../globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "../../globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:27.693] Server  ERROR    ⨯ ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '../../globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "../../globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:27.694] Server  ERROR    ⨯ ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '../../globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "../../globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:27.702] Server  ERROR    ⨯ ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '../../globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "../../globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:27.703] Server  ERROR    ⨯ ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '../../globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "../../globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:27.703] Server  ERROR    ⨯ ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '../../globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "../../globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:27.709] Server  LOG      ✓ Compiled in 106ms
+[00:07:38.524] Browser ERROR   ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '../../globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "../../globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+https://nextjs.org/docs/messages/module-not-found
+[00:07:50.545] Server  ERROR    ⨯ ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '../../globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "../../globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:07:50.672] Browser ERROR   ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '../../globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "../../globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+https://nextjs.org/docs/messages/module-not-found
+[00:07:51.063] Browser ERROR   ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '../../globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "../../globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+https://nextjs.org/docs/messages/module-not-found
+[00:07:51.149] Browser ERROR   uncaughtError: Error: ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '../../globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "../../globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:07:51.309] Browser ERROR   ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '../../globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "../../globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+https://nextjs.org/docs/messages/module-not-found
+[00:07:51.309] Browser ERROR   ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '../../globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "../../globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+https://nextjs.org/docs/messages/module-not-found
+[00:07:51.309] Browser ERROR   ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '../../globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "../../globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+https://nextjs.org/docs/messages/module-not-found
+[00:07:51.309] Browser ERROR   ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '../../globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "../../globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+https://nextjs.org/docs/messages/module-not-found
+[00:07:51.309] Browser ERROR   ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '../../globals.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "../../globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 |
+  4 | export const metadata: Metadata = {
+  5 |   title: "Resume",
+
+https://nextjs.org/docs/messages/module-not-found
+[00:08:14.724] Server  LOG      ✓ Compiled in 59ms

@@ -1,0 +1,53 @@
+/* [project]/globals.css [app-client] (css) */
+nav ul {
+  justify-content: space-around;
+  align-items: center;
+  list-style: none;
+  display: flex;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #d3d3d3;
+}
+
+nav {
+  background-color: #000;
+  padding: .01px;
+}
+
+.logInPanel {
+  background-color: #808080bf;
+  border-radius: 10px;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  gap: 10px;
+  padding: 18px;
+  display: flex;
+}
+
+.loginPanelContainer {
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+}
+
+.loginTextBoxContainer {
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  display: flex;
+}
+
+.bg-black {
+  background-color: #00008b;
+}
+
+/*# sourceMappingURL=globals_80c8e595.css.map*/
