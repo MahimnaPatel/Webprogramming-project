@@ -11,6 +11,7 @@ type Page = {
 
 const pages: Page[] = [
   { visibleName: "Home", link: "/" },
+  { visibleName: "Login", link: "/unauthenticated" },
   { visibleName: "Item View", link: "/item-view" },
   { visibleName: "Form View", link: "/form-view" },
 ];
