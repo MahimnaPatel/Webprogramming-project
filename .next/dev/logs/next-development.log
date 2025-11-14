@@ -1719,3 +1719,35 @@ Import traces:
 [20:11:04.882] Server  LOG      ✓ Compiled in 12ms
 [20:11:12.950] Server  LOG      ✓ Compiled in 15ms
 [20:11:34.404] Server  LOG      ✓ Compiled in 27ms
+[20:14:49.491] Server  LOG      ✓ Compiled in 21ms
+[20:14:52.304] Server  LOG      ✓ Compiled in 4ms
+[20:15:04.171] Server  LOG      ✓ Compiled in 23ms
+[20:24:37.828] Server  LOG      ✓ Compiled in 41ms
+[20:24:48.251] Server  LOG      ✓ Compiled in 11ms
+[20:37:38.904] Server  LOG      ✓ Compiled in 89ms
+[20:37:43.885] Server  LOG      ✓ Compiled in 9ms
+[20:38:23.779] Server  LOG      ✓ Compiled in 25ms
+[20:38:34.649] Server  LOG      ✓ Compiled in 18ms
+[20:38:43.238] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[20:38:43.240] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[20:38:43.251] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[20:38:43.293] Browser ERROR   uncaughtError: ReferenceError: Can't find variable: addSquare
+[20:41:17.924] Server  LOG      ✓ Compiled in 82ms
+[20:41:51.824] Server  LOG      ✓ Compiled in 17ms
+[20:42:14.181] Server  LOG      ✓ Compiled in 11ms
+[20:42:46.999] Server  LOG      ✓ Compiled in 17ms
+[20:43:02.197] Server  LOG      ✓ Compiled in 12ms
+[20:43:11.512] Server  LOG      ✓ Compiled in 10ms
+[20:44:01.066] Server  LOG      ✓ Compiled in 23ms
+[20:45:03.075] Server  LOG      ✓ Compiled in 30ms
+[20:45:36.143] Server  LOG      ✓ Compiled in 10ms
+[20:47:39.486] Server  LOG      ✓ Compiled in 23ms
+[20:48:05.180] Server  LOG      ✓ Compiled in 10ms
+[20:49:35.959] Server  LOG      ✓ Compiled in 81ms
+[20:52:04.938] Server  LOG      ✓ Compiled in 76ms
+[20:52:55.818] Server  LOG      ✓ Compiled in 20ms
+[20:53:13.655] Server  LOG      ✓ Compiled in 15ms
+[20:57:25.521] Server  LOG      ✓ Compiled in 88ms
+[20:58:00.824] Server  LOG      ✓ Compiled in 16ms
+[21:02:49.647] Server  LOG      ✓ Compiled in 83ms
+[21:03:01.353] Server  LOG      ✓ Compiled in 19ms
