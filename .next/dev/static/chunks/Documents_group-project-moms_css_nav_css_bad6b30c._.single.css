@@ -1,7 +1,7 @@
 /* [project]/Documents/group-project-moms/css/nav.css [app-client] (css) */
 nav ul {
-  justify-content: space-around;
-  align-items: center;
+  justify-content: left;
+  align-items: left;
   list-style: none;
   display: flex;
 }
@@ -17,7 +17,7 @@ nav a:hover {
 
 nav {
   background-color: #000;
-  padding: .01px;
+  padding: .5px;
 }
 
 /*# sourceMappingURL=Documents_group-project-moms_css_nav_css_bad6b30c._.single.css.map*/
