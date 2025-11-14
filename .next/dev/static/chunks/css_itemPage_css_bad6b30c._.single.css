@@ -1,0 +1,13 @@
+/* [project]/css/itemPage.css [app-client] (css) */
+.item_Page {
+  box-sizing: border-box;
+  background-color: #fc5a5a;
+  justify-content: space-around;
+  width: 100vw;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+/*# sourceMappingURL=css_itemPage_css_bad6b30c._.single.css.map*/

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/css/itemPage.css"],"sourcesContent":[".item_Page {\n  display: flex;\n  justify-content: space-around;\n  background-color: rgb(252, 90, 90);\n  min-height: 100vh;\n  width: 100vw;\n  margin: 0px;\n  padding: 0px;\n  box-sizing: border-box;\n}"],"names":[],"mappings":"AAAA"}}]
+}
