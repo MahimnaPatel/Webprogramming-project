@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///Users/owenk/Documents/group-project-moms/src/app/unauthenticated/page.tsx"],"sourcesContent":["export default function Unauthenicated() {\n    return (<div>\n        <section className=\"loginPanelContainer\">\n            <form method=\"POST\" action=\"\" className=\"logInPanel\">\n\n                <label htmlFor=\"username\">Username:</label>\n                <input type=\"text\" id=\"username\" name=\"username\" required className=\"bg-[#424242]\"/>\n\n                <label htmlFor=\"password\">Password:</label>\n                <input type=\"text\" id=\"password\" name=\"password\" required className=\"bg-[#424242]\"/>\n\n                <button type=\"submit\" className=\"bg-[#424242]\">Enter</button>\n            </form>\n        </section>\n    </div>)\n}"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACpB,qBAAQ,uRAAC;kBACL,cAAA,uRAAC;YAAQ,WAAU;sBACf,cAAA,uRAAC;gBAAK,QAAO;gBAAO,QAAO;gBAAG,WAAU;;kCAEpC,uRAAC;wBAAM,SAAQ;kCAAW;;;;;;kCAC1B,uRAAC;wBAAM,MAAK;wBAAO,IAAG;wBAAW,MAAK;wBAAW,QAAQ;wBAAC,WAAU;;;;;;kCAEpE,uRAAC;wBAAM,SAAQ;kCAAW;;;;;;kCAC1B,uRAAC;wBAAM,MAAK;wBAAO,IAAG;wBAAW,MAAK;wBAAW,QAAQ;wBAAC,WAAU;;;;;;kCAEpE,uRAAC;wBAAO,MAAK;wBAAS,WAAU;kCAAe;;;;;;;;;;;;;;;;;;;;;;AAI/D","debugId":null}}]
-}

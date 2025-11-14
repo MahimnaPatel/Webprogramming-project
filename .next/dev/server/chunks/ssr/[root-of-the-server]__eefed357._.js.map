@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///Users/owenk/Documents/group-project-moms/src/app/item-view/page.tsx"],"sourcesContent":["export default function ItemView() {\n    return (<div>\n        <p>ItemView Page</p>\n    </div>)\n}"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACpB,qBAAQ,uRAAC;kBACL,cAAA,uRAAC;sBAAE;;;;;;;;;;;AAEX","debugId":null}}]
-}
