@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///Users/owenk/Documents/group-project-moms/src/app/page.tsx"],"sourcesContent":["export default function Home() {\n    return (<div>\n        <p>yo wassup let's make this website</p>\n    </div>)\n}"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACpB,qBAAQ,uRAAC;kBACL,cAAA,uRAAC;sBAAE;;;;;;;;;;;AAEX","debugId":null}}]
-}
