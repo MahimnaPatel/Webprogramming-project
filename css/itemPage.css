@@ -1,10 +1,104 @@
 .item_Page {
   display: flex;
-  justify-content: space-around;
+  justify-content: center;
+  align-items: flex-start;
   background-color: rgb(252, 90, 90);
   min-height: 100vh;
   width: 100vw;
-  margin: 0px;
-  padding: 0px;
+  margin: 0;
+  padding-top: 40px;
   box-sizing: border-box;
+}
+
+.input_wrapper {
+    background: rgb(31, 31, 31);
+    padding: 14px;
+    border-radius: 12px;
+    box-shadow: 0 12px 32px rgba(185, 185, 185, 0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.input_container {
+    margin-top: 0px;    /* smaller spacing between label and input */
+}
+
+.wrapper_text {
+    color: white;
+    margin: 0;
+    padding: 0;
+    line-height: 0;
+}
+
+.status_row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    align-self: flex-start;
+}
+
+.text_input {
+    width: 300px;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.status_box {
+    width: 150px;
+}
+
+.status_buttons {
+    display: flex;
+    gap: 5px;
+}
+
+.status_btn {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    opacity: 0.5;
+    transition: opacity 0.2s;
+}
+
+.status_btn.active {
+    opacity: 1;
+}
+
+.status_btn.green {
+    background-color: #28a745;
+    width: 45px;
+    height: 40px;
+}
+
+.status_btn.yellow {
+    background-color: #ffc107;
+    width: 45px;
+    height: 40px;
+}
+
+.status_btn.red {
+    background-color: #dc3545;
+    width: 45px;
+    height: 40px;
+}
+
+.add_button {
+    margin-top: 12px;
+    display: flex;
+    gap: 5px;
+}
+
+.add_button_itself {
+    background-color: #dc3545;
+    color: white;
+    font-size: 12px;
+    width: 100px;
+    height: 40px;
 }
