@@ -2,5 +2,5 @@
   "version": 3,
   "sources": [],
   "sections": [
-    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/css/formView.css"],"sourcesContent":[""],"names":[],"mappings":""}}]
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/css/formView.css"],"sourcesContent":[".page-container {\r\n  min-height: 100vh;\r\n  display: flex;\r\n  flex-direction: column;\r\n}\r\n\r\n.page-container footer {\r\n  margin-top: 20px;;\r\n}\r\n\r\n.page-content {\r\n  flex: 1;\r\n}\r\n"],"names":[],"mappings":"AAAA;;;;;;AAMA;;;;AAIA"}}]
 }

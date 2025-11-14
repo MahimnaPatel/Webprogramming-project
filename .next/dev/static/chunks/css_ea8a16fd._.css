@@ -239,6 +239,18 @@ nav {
 }
 
 /* [project]/css/formView.css [app-client] (css) */
+.page-container {
+  flex-direction: column;
+  min-height: 100vh;
+  display: flex;
+}
 
+.page-container footer {
+  margin-top: 20px;
+}
+
+.page-content {
+  flex: 1;
+}
 
 /*# sourceMappingURL=css_ea8a16fd._.css.map*/

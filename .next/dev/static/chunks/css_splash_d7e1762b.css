@@ -1,0 +1,51 @@
+/* [project]/css/splash.css [app-client] (css) */
+.splash-container {
+  background-image: url("https://images.unsplash.com/photo-1571573750055-39cfc5545c23?fm=jpg&q=60&w=3000");
+  background-position: center;
+  background-size: cover;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  padding: 20px;
+  display: flex;
+}
+
+.splash-square {
+  text-align: center;
+  color: #fff;
+  background-color: #000000bf;
+  border-radius: 10px;
+  max-width: 500px;
+  padding: 40px;
+  box-shadow: 0 4px 8px #0000001a;
+}
+
+.splash-title {
+  margin-bottom: 10px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.splash-text {
+  margin-bottom: 25px;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.splash-button {
+  color: #fff;
+  background-color: #ff69b4;
+  border: none;
+  border-radius: 5px;
+  padding: 12px 25px;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.splash-button:hover {
+  background-color: #ff85c1;
+}
+
+/*# sourceMappingURL=css_splash_d7e1762b.css.map*/

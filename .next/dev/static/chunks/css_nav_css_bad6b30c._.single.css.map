@@ -2,5 +2,5 @@
   "version": 3,
   "sources": [],
   "sections": [
-    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/css/nav.css"],"sourcesContent":["nav ul {\n  display: flex;                 \n  justify-content: space-around;\n  align-items: center;\n  list-style: none;\n  margin: 0;\n  padding: 0;\n}\n\nnav a {\n    color: white;\n    text-decoration: none;\n}\n\nnav a:hover {\n  color: lightgray;\n}\n\nnav {\n    background-color: black;\n    padding: 0.01;\n}"],"names":[],"mappings":"AAAA;;;;;;;;;AASA;;;;;AAKA;;;;AAIA"}}]
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/css/nav.css"],"sourcesContent":["nav ul {\r\n  display: flex;                 \r\n  justify-content: space-around;\r\n  align-items: center;\r\n  list-style: none;\r\n  margin: 0;\r\n  padding: 0;\r\n}\r\n\r\nnav a {\r\n    color: white;\r\n    text-decoration: none;\r\n}\r\n\r\nnav a:hover {\r\n  color: lightgray;\r\n}\r\n\r\nnav {\r\n    background-color: black;\r\n    padding: 0.01;\r\n}"],"names":[],"mappings":"AAAA;;;;;;;;;AASA;;;;;AAKA;;;;AAIA"}}]
 }
