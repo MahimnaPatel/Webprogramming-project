@@ -291,13 +291,22 @@ function ItemView() {
                                 className: "square",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        className: "square_title",
                                         children: block.title
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/item-view/page.tsx",
+                                        lineNumber: 101,
+                                        columnNumber: 29
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("hr", {
+                                        className: "square_hr"
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/item-view/page.tsx",
                                         lineNumber: 102,
                                         columnNumber: 29
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        className: "square_description",
                                         children: block.description
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/item-view/page.tsx",
@@ -313,16 +322,27 @@ function ItemView() {
                                         fileName: "[project]/src/app/item-view/page.tsx",
                                         lineNumber: 104,
                                         columnNumber: 29
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                        className: "delete_button",
+                                        onClick: ()=>{
+                                            setBlocks(blocks.filter((_, i)=>i !== index));
+                                        },
+                                        children: "Delete"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/item-view/page.tsx",
+                                        lineNumber: 105,
+                                        columnNumber: 29
                                     }, this)
                                 ]
                             }, index, true, {
                                 fileName: "[project]/src/app/item-view/page.tsx",
-                                lineNumber: 101,
+                                lineNumber: 100,
                                 columnNumber: 25
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/app/item-view/page.tsx",
-                        lineNumber: 99,
+                        lineNumber: 98,
                         columnNumber: 17
                     }, this)
                 ]

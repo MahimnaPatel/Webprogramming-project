@@ -1751,3 +1751,312 @@ Import traces:
 [20:58:00.824] Server  LOG      ✓ Compiled in 16ms
 [21:02:49.647] Server  LOG      ✓ Compiled in 83ms
 [21:03:01.353] Server  LOG      ✓ Compiled in 19ms
+[21:06:51.688] Server  LOG      ✓ Compiled in 35ms
+[21:07:33.731] Server  LOG      ✓ Compiled in 15ms
+[21:07:47.073] Server  LOG      ✓ Compiled in 10ms
+[21:14:05.209] Server  LOG      ✓ Compiled in 12ms
+[21:14:17.550] Server  LOG      ✓ Compiled in 12ms
+[21:14:25.647] Server  LOG      ✓ Compiled in 9ms
+[21:15:07.586] Server  LOG      ✓ Compiled in 9ms
+[21:15:14.368] Server  LOG      ✓ Compiled in 11ms
+[21:20:12.785] Server  LOG      ✓ Compiled in 64ms
+[21:20:25.906] Server  LOG      ✓ Compiled in 27ms
+[21:20:47.806] Server  LOG      ✓ Compiled in 11ms
+[21:21:08.530] Server  LOG      ✓ Compiled in 10ms
+[21:21:16.724] Server  LOG      ✓ Compiled in 6ms
+[21:21:36.841] Server  LOG      ✓ Compiled in 4ms
+[21:22:00.076] Server  LOG      ✓ Compiled in 4ms
+[21:22:33.110] Server  LOG      ✓ Compiled in 3ms
+[21:26:44.095] Server  LOG      ✓ Compiled in 15ms
+[21:27:03.136] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import trace:
+  Client Component Browser:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.143] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.145] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.146] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.147] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.149] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.150] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.151] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import trace:
+  Client Component Browser:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.152] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import trace:
+  Client Component Browser:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.162] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.178] Server  LOG      ✓ Compiled in 142ms
+[21:27:07.761] Browser ERROR   ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+Import trace:
+  Client Component Browser:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[21:28:57.807] Server  LOG      ✓ Compiled in 9ms
+[21:29:06.963] Server  LOG      ✓ Compiled in 13ms
+[21:29:48.159] Server  LOG      ✓ Compiled in 18ms
+[21:33:37.090] Server  LOG      ✓ Compiled in 43ms
+[21:33:47.780] Server  LOG      ✓ Compiled in 10ms
+[21:33:54.204] Server  LOG      ✓ Compiled in 12ms
+[21:34:32.750] Server  LOG      ✓ Compiled in 16ms
+[21:34:58.956] Server  LOG      ✓ Compiled in 6ms
+[21:37:32.824] Server  LOG      ✓ Compiled in 10ms
+[21:38:32.724] Server  LOG      ✓ Compiled in 11ms
+[21:39:00.349] Server  LOG      ✓ Compiled in 35ms
+[21:41:08.847] Server  LOG      ✓ Compiled in 32ms
+[21:41:46.963] Server  LOG      ✓ Compiled in 59ms
+[21:42:01.703] Server  LOG      ✓ Compiled in 15ms
+[21:42:05.632] Server  LOG      ✓ Compiled in 3ms
+[21:42:12.682] Server  LOG      ✓ Compiled in 7ms
+[21:42:48.166] Server  LOG      ✓ Compiled in 14ms
+[21:43:22.270] Server  LOG      ✓ Compiled in 21ms
+[21:43:43.237] Server  LOG      ✓ Compiled in 10ms
+[21:43:50.916] Server  LOG      ✓ Compiled in 16ms
+[21:47:36.738] Server  LOG      ✓ Compiled in 9ms
+[21:47:43.924] Server  LOG      ✓ Compiled in 8ms
+[21:47:52.648] Server  LOG      ✓ Compiled in 8ms
+[21:49:11.537] Server  LOG      ✓ Compiled in 7ms
+[21:49:31.029] Server  LOG      ✓ Compiled in 10ms
+[21:49:48.062] Server  LOG      ✓ Compiled in 12ms
+[21:53:01.196] Server  LOG      ✓ Compiled in 8ms
+[21:53:14.826] Server  LOG      ✓ Compiled in 12ms
+[21:55:53.100] Server  LOG      ✓ Compiled in 66ms
+[21:56:08.484] Server  LOG      ✓ Compiled in 11ms
+[21:56:27.768] Server  LOG      ✓ Compiled in 7ms
+[21:56:50.306] Server  LOG      ✓ Compiled in 10ms
+[21:56:56.177] Server  LOG      ✓ Compiled in 12ms
+[21:57:03.191] Server  LOG      ✓ Compiled in 13ms
+[22:01:12.321] Server  LOG      ✓ Compiled in 49ms
+[22:01:27.821] Server  LOG      ✓ Compiled in 8ms
+[22:01:56.282] Server  LOG      ✓ Compiled in 14ms
+[22:02:01.750] Server  LOG      ✓ Compiled in 3ms
+[22:02:16.112] Server  LOG      ✓ Compiled in 11ms
+[22:02:30.461] Server  LOG      ✓ Compiled in 8ms

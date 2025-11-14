@@ -95,16 +95,26 @@ export default function ItemView() {
                     </div>
 
                 </div>
-
                 <div className="squares_container">
                     {blocks.map((block, index) => (
-                        <div key={index} className="square">
-                            <p>{block.title}</p>
-                            <p>{block.description}</p>
+                        <div className="square" key={index}>
+                            <p className="square_title">{block.title}</p>
+                            <hr className="square_hr" />
+                            <p className="square_description">{block.description}</p>
                             <p style={{ color: getColorHex(block.color) }}>{block.status}</p>
+                            <button 
+                                className="delete_button"
+                                onClick={() => {
+                                    setBlocks(blocks.filter((_, i) => i !== index));
+                                }}
+                            >
+                                Delete
+                            </button>
                         </div>
                     ))}
                 </div>
+
+
 
             </div>
         </>
