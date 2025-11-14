@@ -1,0 +1,2062 @@
+[00:00:00.525] Server  LOG      ✓ Ready in 340ms
+[00:00:04.476] Server  ERROR    ⨯ ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:04.482] Server  ERROR    ⨯ ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./src/app/item-view/page.tsx:6:1
+Module not found: Can't resolve '../../css/itemPage.module.css'
+  4 | import { usePathname } from "next/navigation";
+  5 | import Nav from "../components/nav-bar";
+> 6 | import "../../css/itemPage.module.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface Job {
+  9 |   id: number;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:04.972] Browser ERROR   uncaughtError: Error: ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:05.207] Browser ERROR   ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:05.207] Browser ERROR   ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:05.207] Browser ERROR   ./src/app/item-view/page.tsx:6:1
+Module not found: Can't resolve '../../css/itemPage.module.css'
+  4 | import { usePathname } from "next/navigation";
+  5 | import Nav from "../components/nav-bar";
+> 6 | import "../../css/itemPage.module.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface Job {
+  9 |   id: number;
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:05.207] Browser ERROR   ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:05.207] Browser ERROR   ./src/app/item-view/page.tsx:6:1
+Module not found: Can't resolve '../../css/itemPage.module.css'
+  4 | import { usePathname } from "next/navigation";
+  5 | import Nav from "../components/nav-bar";
+> 6 | import "../../css/itemPage.module.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface Job {
+  9 |   id: number;
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:05.208] Browser ERROR   ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:05.208] Browser ERROR   ./src/app/item-view/page.tsx:6:1
+Module not found: Can't resolve '../../css/itemPage.module.css'
+  4 | import { usePathname } from "next/navigation";
+  5 | import Nav from "../components/nav-bar";
+> 6 | import "../../css/itemPage.module.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface Job {
+  9 |   id: number;
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:05.281] Browser ERROR   ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:05.282] Browser ERROR   ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:05.282] Browser ERROR   ./src/app/item-view/page.tsx:6:1
+Module not found: Can't resolve '../../css/itemPage.module.css'
+  4 | import { usePathname } from "next/navigation";
+  5 | import Nav from "../components/nav-bar";
+> 6 | import "../../css/itemPage.module.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface Job {
+  9 |   id: number;
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:05.282] Browser ERROR   uncaughtError: Error: ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:05.282] Browser ERROR   ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:05.282] Browser ERROR   ./src/app/item-view/page.tsx:6:1
+Module not found: Can't resolve '../../css/itemPage.module.css'
+  4 | import { usePathname } from "next/navigation";
+  5 | import Nav from "../components/nav-bar";
+> 6 | import "../../css/itemPage.module.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface Job {
+  9 |   id: number;
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:16.823] Server  ERROR    ⨯ ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:16.986] Browser ERROR   ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:29.113] Server  LOG      ✓ Compiled in 15ms
+[00:03:01.763] Browser ERROR   ./src/app/item-view/page.tsx:6:1
+Module not found: Can't resolve './itemView.css'
+  4 | import { usePathname } from "next/navigation";
+  5 | import Nav from "../components/nav-bar";
+> 6 | import "./itemView.css"; // optional CSS file
+    | ^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface Job {
+  9 |   id: number;
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:01.763] Browser ERROR   ./src/app/item-view/page.tsx:6:1
+Module not found: Can't resolve './itemPage.css'
+  4 | import { usePathname } from "next/navigation";
+  5 | import Nav from "../components/nav-bar";
+> 6 | import "./itemPage.css"; // optional CSS file
+    | ^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface Job {
+  9 |   id: number;
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:01.763] Browser ERROR   ./src/app/item-view/page.tsx:6:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  4 | import { usePathname } from "next/navigation";
+  5 | import Nav from "../components/nav-bar";
+> 6 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface Job {
+  9 |   id: number;
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:01.763] Browser ERROR   ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:01.763] Browser ERROR   ./src/app/item-view/page.tsx:6:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  4 | import { usePathname } from "next/navigation";
+  5 | import Nav from "../components/nav-bar";
+> 6 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface Job {
+  9 |   id: number;
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:01.763] Browser ERROR   ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:01.763] Browser ERROR   ./src/app/item-view/page.tsx:20:25
+Ecmascript file had an error
+  18 | }
+  19 |
+> 20 | export default function ItemView() {
+     |                         ^^^^^^^^
+  21 |   const pathName = usePathname();
+  22 |
+  23 |   const [jobs, setJobs] = useState<Job[]>([]);
+
+the name `ItemView` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+[00:03:01.763] Browser ERROR   ./src/app/item-view/page.tsx:20:1
+Ecmascript file had an error
+   18 | }
+   19 |
+>  20 | export default function ItemView() {
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  21 |   const pathName = usePathname();
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  22 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  23 |   const [jobs, setJobs] = useState<Job[]>([]);
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  24 |   const [company, setCompany] = useState("");
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  25 |   const [position, setPosition] = useState("");
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  26 |   const [status, setStatus] = useState("Applied");
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  27 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  28 |   const handleAddJob = (e: React.FormEvent) => {
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  29 |     e.preventDefault();
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  30 |     if (!company || !position) return;
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  31 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  32 |     const newJob: Job = {
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  33 |       id: Date.now(),
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  34 |       company,
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  35 |       position,
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  36 |       status,
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  37 |     };
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  38 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  39 |     setJobs([...jobs, newJob]);
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  40 |     setCompany("");
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  41 |     setPosition("");
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  42 |     setStatus("Applied");
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  43 |   };
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  44 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  45 |   const handleStatusChange = (id: number, newStatus: string) => {
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  46 |     setJobs(jobs.map((job) => (job.id === id ? { ...job, status: newStatus } : job)));
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  47 |   };
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  48 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  49 |   const handleDelete = (id: number) => {
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  50 |     setJobs(jobs.filter((job) => job.id !== id));
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  51 |   };
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  52 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  53 |   return (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  54 |     <div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  55 |       <Nav currentPage={pathName} />
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  56 |       <div className="tracker-container">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  57 |         <h1>Internship Tracker</h1>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  58 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  59 |         <form onSubmit={handleAddJob} className="job-form">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  60 |           <input
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  61 |             type="text"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  62 |             placeholder="Company Name"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  63 |             value={company}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  64 |             onChange={(e) => setCompany(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  65 |           />
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  66 |           <input
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  67 |             type="text"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  68 |             placeholder="Position Title"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  69 |             value={position}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  70 |             onChange={(e) => setPosition(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  71 |           />
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  72 |           <select value={status} onChange={(e) => setStatus(e.target.value)}>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  73 |             <option value="Applied">Applied</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  74 |             <option value="Interview">Interview</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  75 |             <option value="Offer">Offer</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  76 |             <option value="Rejected">Rejected</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  77 |           </select>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  78 |           <button type="submit">Add</button>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  79 |         </form>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  80 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  81 |         <ul className="job-list">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  82 |           {jobs.map((job) => (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  83 |             <li key={job.id} className="job-card">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  84 |               <div className="job-info">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  85 |                 <h3>{job.position}</h3>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  86 |                 <p>{job.company}</p>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  87 |               </div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  88 |               <div className="job-actions">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  89 |                 <select
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  90 |                   value={job.status}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  91 |                   onChange={(e) => handleStatusChange(job.id, e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  92 |                 >
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  93 |                   <option value="Applied">Applied</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  94 |                   <option value="Interview">Interview</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  95 |                   <option value="Offer">Offer</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  96 |                   <option value="Rejected">Rejected</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  97 |                 </select>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  98 |                 <button onClick={() => handleDelete(job.id)}>🗑️</button>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  99 |               </div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 100 |             </li>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 101 |           ))}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 102 |         </ul>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 103 |       </div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 104 |     </div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 105 |   );
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 106 | }
+      | ^^
+
+the name `default` is exported multiple times
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+[00:03:01.763] Browser ERROR   ./src/app/item-view/page.tsx:6:1
+Module not found: Can't resolve '../../css/itemPage.module.css'
+  4 | import { usePathname } from "next/navigation";
+  5 | import Nav from "../components/nav-bar";
+> 6 | import styles from "../../css/itemPage.module.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | export default function ItemView() {
+  9 |   return <div className={styles.trackerContainer}> ... </div>;
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:01.763] Browser ERROR   ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:01.763] Browser ERROR   ./src/app/item-view/page.tsx:21:25
+Ecmascript file had an error
+  19 | }
+  20 |
+> 21 | export default function ItemView() {
+     |                         ^^^^^^^^
+  22 |   const pathName = usePathname();
+  23 |
+  24 |   const [jobs, setJobs] = useState<Job[]>([]);
+
+the name `ItemView` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+[00:03:01.763] Browser ERROR   ./src/app/item-view/page.tsx:21:1
+Ecmascript file had an error
+   19 | }
+   20 |
+>  21 | export default function ItemView() {
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  22 |   const pathName = usePathname();
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  23 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  24 |   const [jobs, setJobs] = useState<Job[]>([]);
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  25 |   const [company, setCompany] = useState("");
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  26 |   const [position, setPosition] = useState("");
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  27 |   const [status, setStatus] = useState("Applied");
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  28 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  29 |   const handleAddJob = (e: React.FormEvent) => {
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  30 |     e.preventDefault();
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  31 |     if (!company || !position) return;
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  32 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  33 |     const newJob: Job = {
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  34 |       id: Date.now(),
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  35 |       company,
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  36 |       position,
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  37 |       status,
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  38 |     };
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  39 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  40 |     setJobs([...jobs, newJob]);
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  41 |     setCompany("");
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  42 |     setPosition("");
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  43 |     setStatus("Applied");
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  44 |   };
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  45 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  46 |   const handleStatusChange = (id: number, newStatus: string) => {
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  47 |     setJobs(jobs.map((job) => (job.id === id ? { ...job, status: newStatus } : job)));
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  48 |   };
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  49 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  50 |   const handleDelete = (id: number) => {
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  51 |     setJobs(jobs.filter((job) => job.id !== id));
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  52 |   };
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  53 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  54 |   return (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  55 |     <div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  56 |       <Nav currentPage={pathName} />
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  57 |       <div className="tracker-container">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  58 |         <h1>Internship Tracker</h1>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  59 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  60 |         <form onSubmit={handleAddJob} className="job-form">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  61 |           <input
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  62 |             type="text"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  63 |             placeholder="Company Name"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  64 |             value={company}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  65 |             onChange={(e) => setCompany(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  66 |           />
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  67 |           <input
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  68 |             type="text"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  69 |             placeholder="Position Title"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  70 |             value={position}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  71 |             onChange={(e) => setPosition(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  72 |           />
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  73 |           <select value={status} onChange={(e) => setStatus(e.target.value)}>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  74 |             <option value="Applied">Applied</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  75 |             <option value="Interview">Interview</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  76 |             <option value="Offer">Offer</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  77 |             <option value="Rejected">Rejected</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  78 |           </select>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  79 |           <button type="submit">Add</button>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  80 |         </form>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  81 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  82 |         <ul className="job-list">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  83 |           {jobs.map((job) => (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  84 |             <li key={job.id} className="job-card">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  85 |               <div className="job-info">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  86 |                 <h3>{job.position}</h3>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  87 |                 <p>{job.company}</p>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  88 |               </div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  89 |               <div className="job-actions">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  90 |                 <select
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  91 |                   value={job.status}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  92 |                   onChange={(e) => handleStatusChange(job.id, e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  93 |                 >
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  94 |                   <option value="Applied">Applied</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  95 |                   <option value="Interview">Interview</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  96 |                   <option value="Offer">Offer</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  97 |                   <option value="Rejected">Rejected</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  98 |                 </select>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  99 |                 <button onClick={() => handleDelete(job.id)}>🗑️</button>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 100 |               </div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 101 |             </li>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 102 |           ))}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 103 |         </ul>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 104 |       </div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 105 |     </div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 106 |   );
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 107 | }
+      | ^^
+
+the name `default` is exported multiple times
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+[00:03:01.763] Browser ERROR   ./src/app/item-view/page.tsx:7:1
+Module not found: Can't resolve '../../css/itemPage.module.css'
+   5 | import Nav from "../components/nav-bar";
+   6 |
+>  7 | import styles from "../../css/itemPage.module.css";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | export default function ItemView() {
+  10 |   return <div className={styles.trackerContainer}> ... </div>;
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:01.763] Browser ERROR   ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:01.763] Browser ERROR   ./src/app/item-view/page.tsx:21:25
+Ecmascript file had an error
+  19 | }
+  20 |
+> 21 | export default function ItemView() {
+     |                         ^^^^^^^^
+  22 |   const pathName = usePathname();
+  23 |
+  24 |   const [jobs, setJobs] = useState<Job[]>([]);
+
+the name `ItemView` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+[00:03:01.763] Browser ERROR   ./src/app/item-view/page.tsx:21:1
+Ecmascript file had an error
+   19 | }
+   20 |
+>  21 | export default function ItemView() {
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  22 |   const pathName = usePathname();
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  23 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  24 |   const [jobs, setJobs] = useState<Job[]>([]);
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  25 |   const [company, setCompany] = useState("");
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  26 |   const [position, setPosition] = useState("");
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  27 |   const [status, setStatus] = useState("Applied");
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  28 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  29 |   const handleAddJob = (e: React.FormEvent) => {
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  30 |     e.preventDefault();
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  31 |     if (!company || !position) return;
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  32 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  33 |     const newJob: Job = {
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  34 |       id: Date.now(),
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  35 |       company,
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  36 |       position,
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  37 |       status,
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  38 |     };
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  39 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  40 |     setJobs([...jobs, newJob]);
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  41 |     setCompany("");
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  42 |     setPosition("");
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  43 |     setStatus("Applied");
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  44 |   };
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  45 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  46 |   const handleStatusChange = (id: number, newStatus: string) => {
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  47 |     setJobs(jobs.map((job) => (job.id === id ? { ...job, status: newStatus } : job)));
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  48 |   };
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  49 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  50 |   const handleDelete = (id: number) => {
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  51 |     setJobs(jobs.filter((job) => job.id !== id));
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  52 |   };
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  53 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  54 |   return (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  55 |     <div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  56 |       <Nav currentPage={pathName} />
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  57 |       <div className="tracker-container">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  58 |         <h1>Internship Tracker</h1>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  59 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  60 |         <form onSubmit={handleAddJob} className="job-form">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  61 |           <input
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  62 |             type="text"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  63 |             placeholder="Company Name"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  64 |             value={company}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  65 |             onChange={(e) => setCompany(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  66 |           />
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  67 |           <input
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  68 |             type="text"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  69 |             placeholder="Position Title"
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  70 |             value={position}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  71 |             onChange={(e) => setPosition(e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  72 |           />
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  73 |           <select value={status} onChange={(e) => setStatus(e.target.value)}>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  74 |             <option value="Applied">Applied</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  75 |             <option value="Interview">Interview</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  76 |             <option value="Offer">Offer</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  77 |             <option value="Rejected">Rejected</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  78 |           </select>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  79 |           <button type="submit">Add</button>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  80 |         </form>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  81 |
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  82 |         <ul className="job-list">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  83 |           {jobs.map((job) => (
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  84 |             <li key={job.id} className="job-card">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  85 |               <div className="job-info">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  86 |                 <h3>{job.position}</h3>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  87 |                 <p>{job.company}</p>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  88 |               </div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  89 |               <div className="job-actions">
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  90 |                 <select
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  91 |                   value={job.status}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  92 |                   onChange={(e) => handleStatusChange(job.id, e.target.value)}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  93 |                 >
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  94 |                   <option value="Applied">Applied</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  95 |                   <option value="Interview">Interview</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  96 |                   <option value="Offer">Offer</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  97 |                   <option value="Rejected">Rejected</option>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  98 |                 </select>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  99 |                 <button onClick={() => handleDelete(job.id)}>🗑️</button>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 100 |               </div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 101 |             </li>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 102 |           ))}
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 103 |         </ul>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 104 |       </div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 105 |     </div>
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 106 |   );
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 107 | }
+      | ^^
+
+the name `default` is exported multiple times
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+[00:03:01.763] Browser ERROR   ./src/app/item-view/page.tsx:7:1
+Module not found: Can't resolve '../../css/itemPage.module.css'
+   5 | import Nav from "../components/nav-bar";
+   6 |
+>  7 | import styles from "../../css/itemPage.module.css";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | export default function ItemView() {
+  10 |   return <div className={styles.trackerContainer}> ... </div>;
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:01.763] Browser ERROR   ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:01.763] Browser ERROR   ./src/app/item-view/page.tsx:6:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  4 | import { usePathname } from "next/navigation";
+  5 | import Nav from "../components/nav-bar";
+> 6 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface Job {
+  9 |   id: number;
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:01.763] Browser ERROR   ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:01.763] Browser ERROR   ./src/app/item-view/page.tsx:6:1
+Module not found: Can't resolve '../../css/itemPage.module.css'
+  4 | import { usePathname } from "next/navigation";
+  5 | import Nav from "../components/nav-bar";
+> 6 | import "../../css/itemPage.module.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 |
+  8 | interface Job {
+  9 |   id: number;
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:05.066] Browser ERROR   ./src/app/layout.tsx:4:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  2 | import "../../css/globals.css";
+  3 | import "../../css/nav.css";
+> 4 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import "../../css/formView.css";
+  6 |
+  7 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:19:46.710] Server  ERROR    ⨯ ./src/app/item-view/page.tsx:5:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  3 | import { usePathname } from "next/navigation";
+  4 | import Nav from "../components/nav-bar";
+> 5 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function ItemView() {
+  8 |     const pathName = usePathname();
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:19:46.711] Server  ERROR    ⨯ ./src/app/item-view/page.tsx:5:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  3 | import { usePathname } from "next/navigation";
+  4 | import Nav from "../components/nav-bar";
+> 5 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function ItemView() {
+  8 |     const pathName = usePathname();
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:19:46.713] Server  ERROR    ⨯ ./src/app/item-view/page.tsx:5:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  3 | import { usePathname } from "next/navigation";
+  4 | import Nav from "../components/nav-bar";
+> 5 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function ItemView() {
+  8 |     const pathName = usePathname();
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:19:46.713] Server  ERROR    ⨯ ./src/app/item-view/page.tsx:5:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  3 | import { usePathname } from "next/navigation";
+  4 | import Nav from "../components/nav-bar";
+> 5 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function ItemView() {
+  8 |     const pathName = usePathname();
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:19:46.713] Server  ERROR    ⨯ ./src/app/item-view/page.tsx:5:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  3 | import { usePathname } from "next/navigation";
+  4 | import Nav from "../components/nav-bar";
+> 5 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function ItemView() {
+  8 |     const pathName = usePathname();
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:19:46.713] Server  ERROR    ⨯ ./src/app/item-view/page.tsx:5:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  3 | import { usePathname } from "next/navigation";
+  4 | import Nav from "../components/nav-bar";
+> 5 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function ItemView() {
+  8 |     const pathName = usePathname();
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:19:46.718] Server  ERROR    ⨯ ./src/app/item-view/page.tsx:5:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  3 | import { usePathname } from "next/navigation";
+  4 | import Nav from "../components/nav-bar";
+> 5 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function ItemView() {
+  8 |     const pathName = usePathname();
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:19:46.718] Server  ERROR    ⨯ ./src/app/item-view/page.tsx:5:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  3 | import { usePathname } from "next/navigation";
+  4 | import Nav from "../components/nav-bar";
+> 5 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function ItemView() {
+  8 |     const pathName = usePathname();
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:19:46.725] Server  ERROR    ⨯ ./src/app/item-view/page.tsx:5:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  3 | import { usePathname } from "next/navigation";
+  4 | import Nav from "../components/nav-bar";
+> 5 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function ItemView() {
+  8 |     const pathName = usePathname();
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:19:46.726] Server  ERROR    ⨯ ./src/app/item-view/page.tsx:5:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  3 | import { usePathname } from "next/navigation";
+  4 | import Nav from "../components/nav-bar";
+> 5 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function ItemView() {
+  8 |     const pathName = usePathname();
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:19:46.726] Server  ERROR    ⨯ ./src/app/item-view/page.tsx:5:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  3 | import { usePathname } from "next/navigation";
+  4 | import Nav from "../components/nav-bar";
+> 5 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function ItemView() {
+  8 |     const pathName = usePathname();
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:19:46.727] Server  ERROR    ⨯ ./src/app/item-view/page.tsx:5:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  3 | import { usePathname } from "next/navigation";
+  4 | import Nav from "../components/nav-bar";
+> 5 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function ItemView() {
+  8 |     const pathName = usePathname();
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:19:46.728] Server  ERROR    ⨯ ./src/app/item-view/page.tsx:5:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  3 | import { usePathname } from "next/navigation";
+  4 | import Nav from "../components/nav-bar";
+> 5 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function ItemView() {
+  8 |     const pathName = usePathname();
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:19:46.728] Server  ERROR    ⨯ ./src/app/item-view/page.tsx:5:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  3 | import { usePathname } from "next/navigation";
+  4 | import Nav from "../components/nav-bar";
+> 5 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function ItemView() {
+  8 |     const pathName = usePathname();
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:19:46.744] Server  LOG      ✓ Compiled in 94ms
+[00:19:52.739] Browser ERROR   ./src/app/item-view/page.tsx:5:1
+Module not found: Can't resolve '../../css/itemPage.css'
+  3 | import { usePathname } from "next/navigation";
+  4 | import Nav from "../components/nav-bar";
+> 5 | import "../../css/itemPage.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export default function ItemView() {
+  8 |     const pathName = usePathname();
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:22:02.896] Server  LOG      ✓ Compiled in 44ms
+[00:22:49.771] Server  LOG      ✓ Compiled in 14ms
+[00:23:06.723] Server  LOG      ✓ Compiled in 7ms
+[00:23:44.118] Server  LOG      ✓ Compiled in 19ms
+[00:23:53.612] Server  LOG      ✓ Compiled in 7ms
+[00:23:58.608] Server  LOG      ✓ Compiled in 5ms
+[00:24:17.421] Server  LOG      ✓ Compiled in 9ms
+[00:24:20.047] Server  LOG      ✓ Compiled in 3ms
+[00:24:30.628] Server  LOG      ✓ Compiled in 5ms
+[00:25:12.322] Server  LOG      ✓ Compiled in 10ms
+[01:31:55.616] Server  LOG      ✓ Compiled in 34ms
+[01:32:03.398] Server  LOG      ✓ Compiled in 5ms
+[01:32:13.373] Server  LOG      ✓ Compiled in 25ms
+[01:32:26.349] Server  LOG      ✓ Compiled in 4ms
+[01:32:35.409] Server  LOG      ✓ Compiled in 10ms
+[01:49:49.108] Server  LOG      ✓ Compiled in 45ms
+[01:50:12.251] Server  LOG      ✓ Compiled in 2ms
+[02:18:06.979] Server  LOG      ✓ Compiled in 41ms
+[02:22:20.137] Server  LOG      ✓ Compiled in 24ms
+[02:24:45.276] Server  LOG      ✓ Compiled in 13ms
+[02:26:29.810] Server  LOG      ✓ Compiled in 9ms
+[02:26:49.718] Server  LOG      ✓ Compiled in 9ms
+[02:26:57.449] Server  LOG      ✓ Compiled in 3ms
+[02:27:10.224] Server  LOG      ✓ Compiled in 14ms
+[02:28:30.241] Server  LOG      ✓ Compiled in 17ms
+[02:28:52.225] Server  LOG      ✓ Compiled in 4ms
+[02:29:38.053] Server  LOG      ✓ Compiled in 17ms
+[02:30:01.612] Server  LOG      ✓ Compiled in 15ms
+[02:35:20.673] Server  LOG      ✓ Compiled in 19ms
+[02:35:33.076] Server  LOG      ✓ Compiled in 5ms
+[02:35:46.314] Server  LOG      ✓ Compiled in 22ms
+[02:35:51.648] Server  LOG      ✓ Compiled in 4ms
+[02:36:39.759] Server  LOG      ✓ Compiled in 15ms
+[02:37:00.250] Server  LOG      ✓ Compiled in 8ms
+[02:37:31.362] Server  LOG      ✓ Compiled in 5ms
+[02:41:46.791] Server  LOG      ✓ Compiled in 21ms
+[02:41:56.923] Server  LOG      ✓ Compiled in 24ms
+[02:42:53.127] Server  LOG      ✓ Compiled in 16ms
+[02:44:04.208] Server  LOG      ✓ Compiled in 15ms
+[02:44:26.364] Server  LOG      ✓ Compiled in 11ms
+[02:44:53.259] Server  LOG      ✓ Compiled in 11ms
+[02:45:05.513] Server  LOG      ✓ Compiled in 4ms
+[02:45:15.695] Server  LOG      ✓ Compiled in 4ms
+[02:54:15.386] Server  LOG      ✓ Compiled in 108ms
+[02:54:42.607] Server  LOG      ✓ Compiled in 11ms
+[02:54:54.168] Browser ERROR   ./src/app/item-view/page.tsx:12:10
+Parsing ecmascript source code failed
+  10 |     return (
+  11 |     <Nav currentPage={pathName}></Nav>
+> 12 |     <div className = "item_Page">
+     |          ^^^^^^^^^
+  13 |         <p>ItemView Page</p>
+  14 |     </div>)
+  15 | }
+
+Expected ',', got 'className'
+
+Import traces:
+  Client Component Browser:
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/item-view/page.tsx [Client Component SSR]
+    ./src/app/item-view/page.tsx [Server Component]
+[02:55:33.927] Server  LOG      ✓ Compiled in 54ms
+[02:56:05.151] Server  LOG      ✓ Compiled in 8ms
+[02:57:12.478] Server  LOG      ✓ Compiled in 22ms
+[02:57:14.861] Server  LOG      ✓ Compiled in 6ms
+[02:57:25.300] Server  LOG      ✓ Compiled in 4ms
+[02:57:38.558] Server  LOG      ✓ Compiled in 10ms
+[03:02:41.938] Server  LOG      ✓ Compiled in 37ms
+[18:25:21.522] Server  LOG      ✓ Compiled in 43ms
+[18:25:40.241] Server  LOG      ✓ Compiled in 7ms
+[18:34:34.718] Server  LOG      ✓ Compiled in 123ms
+[18:34:40.007] Server  LOG      ✓ Compiled in 6ms
+[18:35:03.663] Server  LOG      ✓ Compiled in 16ms
+[18:35:41.442] Server  LOG      ✓ Compiled in 31ms
+[18:36:08.587] Server  LOG      ✓ Compiled in 13ms
+[18:38:55.657] Server  LOG      ✓ Compiled in 16ms
+[18:39:51.517] Server  LOG      ✓ Compiled in 24ms
+[18:40:25.212] Server  LOG      ✓ Compiled in 36ms
+[18:41:14.807] Server  LOG      ✓ Compiled in 16ms
+[18:45:35.825] Server  LOG      ✓ Compiled in 65ms
+[18:45:58.602] Server  LOG      ✓ Compiled in 23ms
+[18:49:51.049] Server  LOG      ✓ Compiled in 11ms
+[18:50:02.901] Server  LOG      ✓ Compiled in 10ms
+[18:50:24.429] Server  LOG      ✓ Compiled in 8ms
+[18:50:36.845] Server  LOG      ✓ Compiled in 4ms
+[18:50:50.342] Server  LOG      ✓ Compiled in 8ms
+[18:50:58.121] Server  LOG      ✓ Compiled in 13ms
+[18:51:10.114] Server  LOG      ✓ Compiled in 6ms
+[18:51:23.077] Server  LOG      ✓ Compiled in 48ms
+[18:52:06.210] Server  LOG      ✓ Compiled in 7ms
+[18:53:50.168] Server  LOG      ✓ Compiled in 6ms
+[18:54:00.357] Server  LOG      ✓ Compiled in 11ms
+[18:54:08.356] Server  LOG      ✓ Compiled in 9ms
+[18:55:28.384] Server  LOG      ✓ Compiled in 24ms
+[18:55:38.628] Server  LOG      ✓ Compiled in 26ms
+[18:59:50.140] Server  LOG      ✓ Compiled in 87ms
+[19:00:33.972] Server  LOG      ✓ Compiled in 16ms
+[19:00:49.380] Server  LOG      ✓ Compiled in 6ms
+[19:00:59.087] Server  LOG      ✓ Compiled in 5ms
+[19:05:12.131] Server  LOG      ✓ Compiled in 12ms
+[19:06:03.773] Server  LOG      ✓ Compiled in 13ms
+[19:06:27.753] Server  LOG      ✓ Compiled in 10ms
+[19:06:48.773] Server  LOG      ✓ Compiled in 5ms
+[19:07:01.852] Server  LOG      ✓ Compiled in 7ms
+[19:07:09.053] Server  LOG      ✓ Compiled in 2ms
+[19:11:01.594] Server  LOG      ✓ Compiled in 16ms
+[19:12:51.044] Server  LOG      ✓ Compiled in 10ms
+[19:12:58.648] Server  LOG      ✓ Compiled in 7ms
+[19:14:53.741] Server  LOG      ✓ Compiled in 62ms
+[19:15:05.427] Server  LOG      ✓ Compiled in 6ms
+[19:15:42.935] Server  LOG      ✓ Compiled in 3ms
+[19:16:00.968] Server  LOG      ✓ Compiled in 5ms
+[19:16:09.534] Server  LOG      ✓ Compiled in 8ms
+[19:16:43.930] Server  LOG      ✓ Compiled in 10ms
+[19:17:31.065] Server  LOG      ✓ Compiled in 110ms
+[19:17:37.426] Server  LOG      ✓ Compiled in 5ms
+[19:17:42.107] Server  LOG      ✓ Compiled in 44ms
+[19:18:17.914] Server  LOG      ✓ Compiled in 12ms
+[19:18:38.643] Server  LOG      ✓ Compiled in 5ms
+[19:18:44.730] Server  LOG      ✓ Compiled in 6ms
+[19:19:06.751] Server  LOG      ✓ Compiled in 8ms
+[19:19:09.531] Browser ERROR   Failed to fetch RSC payload for http://localhost:3000/item-view. Falling back to browser navigation. {}
+[19:19:09.531] Browser ERROR   unhandledRejection: undefined
+[19:19:09.531] Browser ERROR   Failed to fetch RSC payload for http://localhost:3000/item-view. Falling back to browser navigation. {}
+[19:19:09.531] Browser ERROR   Failed to fetch RSC payload for http://localhost:3000/item-view. Falling back to browser navigation. {}
+[19:20:37.345] Server  LOG      ✓ Compiled in 40ms
+[19:21:59.463] Server  LOG      ✓ Compiled in 78ms
+[19:22:03.780] Server  LOG      ✓ Compiled in 8ms
+[19:22:23.019] Server  LOG      ✓ Compiled in 17ms
+[19:24:02.821] Server  LOG      ✓ Compiled in 18ms
+[19:24:24.314] Server  LOG      ✓ Compiled in 13ms
+[19:24:31.739] Server  LOG      ✓ Compiled in 10ms
+[19:39:19.470] Server  LOG      ✓ Compiled in 76ms
+[19:39:36.474] Server  LOG      ✓ Compiled in 27ms
+[19:39:56.050] Server  LOG      ✓ Compiled in 16ms
+[19:39:59.679] Server  LOG      ✓ Compiled in 2ms
+[19:40:21.327] Server  LOG      ✓ Compiled in 12ms
+[19:40:31.545] Server  LOG      ✓ Compiled in 10ms
+[19:41:12.173] Server  LOG      ✓ Compiled in 12ms
+[19:41:19.532] Server  LOG      ✓ Compiled in 8ms
+[19:41:30.870] Server  LOG      ✓ Compiled in 9ms
+[19:42:07.253] Server  LOG      ✓ Compiled in 8ms
+[19:42:29.120] Server  LOG      ✓ Compiled in 15ms
+[19:42:37.661] Server  LOG      ✓ Compiled in 6ms
+[19:43:01.022] Server  LOG      ✓ Compiled in 9ms
+[19:43:22.390] Server  LOG      ✓ Compiled in 9ms
+[19:44:17.572] Server  LOG      ✓ Compiled in 50ms
+[19:44:37.546] Server  LOG      ✓ Compiled in 15ms
+[19:44:39.989] Server  LOG      ✓ Compiled in 2ms
+[19:45:02.827] Server  LOG      ✓ Compiled in 11ms
+[19:45:42.175] Server  LOG      ✓ Compiled in 12ms
+[19:56:18.582] Server  LOG      ✓ Compiled in 103ms
+[19:56:25.858] Server  LOG      ✓ Compiled in 4ms
+[19:56:29.528] Server  LOG      ✓ Compiled in 7ms
+[19:57:00.081] Server  LOG      ✓ Compiled in 43ms
+[19:57:07.348] Server  LOG      ✓ Compiled in 5ms
+[19:57:30.123] Server  LOG      ✓ Compiled in 14ms
+[19:57:33.527] Server  LOG      ✓ Compiled in 2ms
+[19:57:46.788] Server  LOG      ✓ Compiled in 65ms
+[19:58:05.481] Server  LOG      ✓ Compiled in 30ms
+[19:58:13.873] Server  LOG      ✓ Compiled in 5ms
+[19:58:25.760] Server  LOG      ✓ Compiled in 11ms
+[20:02:44.072] Server  LOG      ✓ Compiled in 36ms
+[20:03:04.840] Server  LOG      ✓ Compiled in 13ms
+[20:03:07.597] Server  LOG      ✓ Compiled in 5ms
+[20:03:25.707] Server  LOG      ✓ Compiled in 8ms
+[20:03:47.776] Server  LOG      ✓ Compiled in 10ms
+[20:04:11.109] Server  LOG      ✓ Compiled in 10ms
+[20:04:25.289] Server  LOG      ✓ Compiled in 9ms
+[20:07:12.681] Server  LOG      ✓ Compiled in 68ms
+[20:07:35.499] Server  LOG      ✓ Compiled in 11ms
+[20:08:01.989] Server  LOG      ✓ Compiled in 16ms
+[20:08:27.275] Server  LOG      ✓ Compiled in 9ms
+[20:09:01.710] Server  LOG      ✓ Compiled in 22ms
+[20:09:08.659] Server  LOG      ✓ Compiled in 8ms
+[20:09:36.715] Server  LOG      ✓ Compiled in 12ms
+[20:09:52.513] Server  LOG      ✓ Compiled in 14ms
+[20:10:07.370] Server  LOG      ✓ Compiled in 17ms
+[20:10:19.988] Server  LOG      ✓ Compiled in 19ms
+[20:10:32.292] Server  LOG      ✓ Compiled in 13ms
+[20:10:43.589] Server  LOG      ✓ Compiled in 12ms
+[20:10:51.185] Server  LOG      ✓ Compiled in 10ms
+[20:10:57.606] Server  LOG      ✓ Compiled in 11ms
+[20:11:04.882] Server  LOG      ✓ Compiled in 12ms
+[20:11:12.950] Server  LOG      ✓ Compiled in 15ms
+[20:11:34.404] Server  LOG      ✓ Compiled in 27ms
+[20:14:49.491] Server  LOG      ✓ Compiled in 21ms
+[20:14:52.304] Server  LOG      ✓ Compiled in 4ms
+[20:15:04.171] Server  LOG      ✓ Compiled in 23ms
+[20:24:37.828] Server  LOG      ✓ Compiled in 41ms
+[20:24:48.251] Server  LOG      ✓ Compiled in 11ms
+[20:37:38.904] Server  LOG      ✓ Compiled in 89ms
+[20:37:43.885] Server  LOG      ✓ Compiled in 9ms
+[20:38:23.779] Server  LOG      ✓ Compiled in 25ms
+[20:38:34.649] Server  LOG      ✓ Compiled in 18ms
+[20:38:43.238] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[20:38:43.240] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[20:38:43.251] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[20:38:43.293] Browser ERROR   uncaughtError: ReferenceError: Can't find variable: addSquare
+[20:41:17.924] Server  LOG      ✓ Compiled in 82ms
+[20:41:51.824] Server  LOG      ✓ Compiled in 17ms
+[20:42:14.181] Server  LOG      ✓ Compiled in 11ms
+[20:42:46.999] Server  LOG      ✓ Compiled in 17ms
+[20:43:02.197] Server  LOG      ✓ Compiled in 12ms
+[20:43:11.512] Server  LOG      ✓ Compiled in 10ms
+[20:44:01.066] Server  LOG      ✓ Compiled in 23ms
+[20:45:03.075] Server  LOG      ✓ Compiled in 30ms
+[20:45:36.143] Server  LOG      ✓ Compiled in 10ms
+[20:47:39.486] Server  LOG      ✓ Compiled in 23ms
+[20:48:05.180] Server  LOG      ✓ Compiled in 10ms
+[20:49:35.959] Server  LOG      ✓ Compiled in 81ms
+[20:52:04.938] Server  LOG      ✓ Compiled in 76ms
+[20:52:55.818] Server  LOG      ✓ Compiled in 20ms
+[20:53:13.655] Server  LOG      ✓ Compiled in 15ms
+[20:57:25.521] Server  LOG      ✓ Compiled in 88ms
+[20:58:00.824] Server  LOG      ✓ Compiled in 16ms
+[21:02:49.647] Server  LOG      ✓ Compiled in 83ms
+[21:03:01.353] Server  LOG      ✓ Compiled in 19ms
+[21:06:51.688] Server  LOG      ✓ Compiled in 35ms
+[21:07:33.731] Server  LOG      ✓ Compiled in 15ms
+[21:07:47.073] Server  LOG      ✓ Compiled in 10ms
+[21:14:05.209] Server  LOG      ✓ Compiled in 12ms
+[21:14:17.550] Server  LOG      ✓ Compiled in 12ms
+[21:14:25.647] Server  LOG      ✓ Compiled in 9ms
+[21:15:07.586] Server  LOG      ✓ Compiled in 9ms
+[21:15:14.368] Server  LOG      ✓ Compiled in 11ms
+[21:20:12.785] Server  LOG      ✓ Compiled in 64ms
+[21:20:25.906] Server  LOG      ✓ Compiled in 27ms
+[21:20:47.806] Server  LOG      ✓ Compiled in 11ms
+[21:21:08.530] Server  LOG      ✓ Compiled in 10ms
+[21:21:16.724] Server  LOG      ✓ Compiled in 6ms
+[21:21:36.841] Server  LOG      ✓ Compiled in 4ms
+[21:22:00.076] Server  LOG      ✓ Compiled in 4ms
+[21:22:33.110] Server  LOG      ✓ Compiled in 3ms
+[21:26:44.095] Server  LOG      ✓ Compiled in 15ms
+[21:27:03.136] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import trace:
+  Client Component Browser:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.143] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.145] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.146] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.147] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.149] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.150] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.151] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import trace:
+  Client Component Browser:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.152] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import trace:
+  Client Component Browser:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.162] Server  ERROR    ⨯ ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+
+
+Import traces:
+  #1 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+  #2 [Client Component Browser]:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/item-view/page.tsx [Client Component Browser]
+    ./src/app/item-view/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[21:27:03.178] Server  LOG      ✓ Compiled in 142ms
+[21:27:07.761] Browser ERROR   ./css/itemPage.css:13:24
+Module not found: Can't resolve 'images/istockphoto-1365312361-612x612.jpg'
+  11 |     /* Background image */
+  12 |     background-image: url("images/istockphoto-1365312361-612x612.jpg"); /* put your image path here */
+> 13 |     background-size: cover;     /* makes image cover whole container */
+     |                        ^
+  14 |     background-position: center; /* centers the image */
+  15 |     background-repeat: no-repeat; /* prevents tiling */
+  16 | }
+
+Import trace:
+  Client Component Browser:
+    ./css/itemPage.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[21:28:57.807] Server  LOG      ✓ Compiled in 9ms
+[21:29:06.963] Server  LOG      ✓ Compiled in 13ms
+[21:29:48.159] Server  LOG      ✓ Compiled in 18ms
+[21:33:37.090] Server  LOG      ✓ Compiled in 43ms
+[21:33:47.780] Server  LOG      ✓ Compiled in 10ms
+[21:33:54.204] Server  LOG      ✓ Compiled in 12ms
+[21:34:32.750] Server  LOG      ✓ Compiled in 16ms
+[21:34:58.956] Server  LOG      ✓ Compiled in 6ms
+[21:37:32.824] Server  LOG      ✓ Compiled in 10ms
+[21:38:32.724] Server  LOG      ✓ Compiled in 11ms
+[21:39:00.349] Server  LOG      ✓ Compiled in 35ms
+[21:41:08.847] Server  LOG      ✓ Compiled in 32ms
+[21:41:46.963] Server  LOG      ✓ Compiled in 59ms
+[21:42:01.703] Server  LOG      ✓ Compiled in 15ms
+[21:42:05.632] Server  LOG      ✓ Compiled in 3ms
+[21:42:12.682] Server  LOG      ✓ Compiled in 7ms
+[21:42:48.166] Server  LOG      ✓ Compiled in 14ms
+[21:43:22.270] Server  LOG      ✓ Compiled in 21ms
+[21:43:43.237] Server  LOG      ✓ Compiled in 10ms
+[21:43:50.916] Server  LOG      ✓ Compiled in 16ms
+[21:47:36.738] Server  LOG      ✓ Compiled in 9ms
+[21:47:43.924] Server  LOG      ✓ Compiled in 8ms
+[21:47:52.648] Server  LOG      ✓ Compiled in 8ms
+[21:49:11.537] Server  LOG      ✓ Compiled in 7ms
+[21:49:31.029] Server  LOG      ✓ Compiled in 10ms
+[21:49:48.062] Server  LOG      ✓ Compiled in 12ms
+[21:53:01.196] Server  LOG      ✓ Compiled in 8ms
+[21:53:14.826] Server  LOG      ✓ Compiled in 12ms
+[21:55:53.100] Server  LOG      ✓ Compiled in 66ms
+[21:56:08.484] Server  LOG      ✓ Compiled in 11ms
+[21:56:27.768] Server  LOG      ✓ Compiled in 7ms
+[21:56:50.306] Server  LOG      ✓ Compiled in 10ms
+[21:56:56.177] Server  LOG      ✓ Compiled in 12ms
+[21:57:03.191] Server  LOG      ✓ Compiled in 13ms
+[22:01:12.321] Server  LOG      ✓ Compiled in 49ms
+[22:01:27.821] Server  LOG      ✓ Compiled in 8ms
+[22:01:56.282] Server  LOG      ✓ Compiled in 14ms
+[22:02:01.750] Server  LOG      ✓ Compiled in 3ms
+[22:02:16.112] Server  LOG      ✓ Compiled in 11ms
+[22:02:30.461] Server  LOG      ✓ Compiled in 8ms
