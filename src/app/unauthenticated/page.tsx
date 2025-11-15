@@ -4,9 +4,12 @@ import Nav from "../components/nav-bar";
 import Footer from "../components/footer";
 import { usePathname } from "next/navigation";
 import "../../../css/formView.css";
+import { useContext } from "react";
+import { AuthContext } from "../../../AuthContext";
 
 export default function Unauthenticated() {
   const pathName = usePathname();
+  const { isLoggedIn, setIsLoggedIn } = useContext(AuthContext);
 
   return (
     <div className="page-container bg-black">
@@ -41,7 +44,9 @@ export default function Unauthenticated() {
               />
             </div>
 
-            <button type="submit" className="bg-[#424242]">Enter</button>
+            <button type="button" className="bg-[#424242]" onClick={() => setIsLoggedIn(true)}>
+              Enter
+            </button>
           </form>
         </section>
       </div>
