@@ -11,9 +11,12 @@ import { AuthProvider } from "../../AuthContext";
 
 export default function Home() {
     const pathName = usePathname();
+   
+
 
     return (
       <div className="splash-container">
+         <Nav currentPage={pathName} />
         <div className="splash-square">
           <h1 className="splash-title">Athens/UGA Opportunity Tracker</h1>
 

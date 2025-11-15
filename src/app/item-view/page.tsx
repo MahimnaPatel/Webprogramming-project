@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import Nav from "../components/nav-bar";
@@ -21,27 +22,29 @@ const getColorForStatus = (status: StatusValue) => {
   return "#9ca3af";
 };
 
+const bulldogImagePath = "/images/bulldog_glasses_red.jpg";
+
 const staticItems: Item[] = [
   {
     title: "UX Design Intern",
     company: "Arcadia Labs",
     description: "Support the design team with mockups and user testing.",
     status: "applied",
-    image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=60",
+    image: bulldogImagePath,
   },
   {
     title: "Marketing Associate",
     company: "Summit Ventures",
     description: "Coordinate campus marketing campaigns for a fintech startup.",
     status: "accepted",
-    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=60",
+    image: bulldogImagePath,
   },
   {
     title: "Community Coordinator",
     company: "Athens Cares",
     description: "Plan nonprofit outreach events and manage volunteers.",
     status: "rejected",
-    image: "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=600&q=60",
+    image: bulldogImagePath,
   },
 ];
 
@@ -50,7 +53,7 @@ const blankForm: Item = {
   company: "",
   description: "",
   status: "",
-  image: "",
+  image: bulldogImagePath,
 };
 
 export default function FormView() {
@@ -59,15 +62,17 @@ export default function FormView() {
   const [items, setItems] = useState<Item[]>(staticItems);
   const [formData, setFormData] = useState<Item>(blankForm);
 
-  const updateField = (field: keyof Item) => (event: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) => {
-    setFormData((prev) => ({ ...prev, [field]: event.target.value }));
-  };
+  const updateField =
+    (field: keyof Item) =>
+    (event: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) => {
+      setFormData((prev) => ({ ...prev, [field]: event.target.value }));
+    };
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     if (!isLoggedIn) return;
 
-    if (!formData.title.trim() || !formData.company.trim() || !formData.image.trim()) {
+    if (!formData.title.trim() || !formData.company.trim()) {
       return;
     }
 
@@ -77,7 +82,11 @@ export default function FormView() {
 
   return (
     <div className="min-h-screen w-full bg-blue-50 p-6">
-      <Nav currentPage={pathName} />
+      <Nav
+        currentPage={pathName}
+        isLoggedIn={isLoggedIn}
+        onLogout={() => setIsLoggedIn(false)}
+      />
 
       {isLoggedIn ? (
         <div className="flex flex-col gap-6 mt-6">
@@ -144,7 +153,7 @@ export default function FormView() {
                 <label className="text-sm font-medium text-gray-700 mb-1">Image URL</label>
                 <input
                   className="border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring focus:ring-blue-200"
-                  placeholder="https://example.com/internship.jpg"
+                  placeholder="/images/bulldog_glasses_red.jpg"
                   value={formData.image}
                   onChange={updateField("image")}
                 />
@@ -168,7 +177,9 @@ export default function FormView() {
                 key={`${item.title}-${index}`}
                 className="flex flex-col bg-white shadow-sm rounded-xl overflow-hidden w-[300px]"
               >
-                <img src={item.image} alt={item.title} className="h-36 w-full object-cover" />
+                <div className="relative h-36 w-full">
+                  <Image src={item.image} alt={item.title} fill sizes="300px" className="object-cover" />
+                </div>
                 <div className="flex flex-col justify-between p-4 h-[200px]">
                   <div>
                     <div className="flex justify-between items-start">
