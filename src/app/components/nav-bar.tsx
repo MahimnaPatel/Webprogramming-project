@@ -35,7 +35,7 @@ export default function Nav({ currentPage }: CurrentPage) {
           .map((page) => (
             <li key={page.visibleName}>
               <Link href={page.link}
-                  className={ page.link.toLowerCase() === currentPage.toLowerCase() ? "text-gray-400" : "text-white"}>
+                  className={ page.link.toLowerCase() === currentPage.toLowerCase() ? "text-gray-400" : "text-black"}>
                 {page.visibleName}
               </Link>
             </li>
@@ -46,7 +46,7 @@ export default function Nav({ currentPage }: CurrentPage) {
             <button onClick={() => {
               setIsLoggedIn(false)
               router.push("/unauthenticated");
-            }} className="text-white">Log Out</button>
+            }} className="text-black">Log Out</button>
           ) : (
             <Link href="/unauthenticated">Login</Link>
           )}

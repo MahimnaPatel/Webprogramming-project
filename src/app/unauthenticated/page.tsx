@@ -20,21 +20,21 @@ export default function Unauthenticated() {
         <section className="loginPanelContainer">
           <form method="POST" action="" className="logInPanel">
 
-            <h2>Log In</h2>
+            <h1 className="text-white text-xl pb-10">Log In</h1>
 
             <div className="loginTextBoxContainer">
-              <label htmlFor="username">Username:</label>
+              <label htmlFor="username" className="text-white pb-4">Username:</label>
               <input 
                 type="text"
                 id="username"
                 name="username"
                 required
-                className="bg-[#424242]"
+                className="bg-[#424242] text-white"
               />
             </div>
 
             <div className="loginTextBoxContainer">
-              <label htmlFor="password">Password:</label>
+              <label htmlFor="password" className="text-white pb-4">Password:</label>
               <input
                 type="text"
                 id="password"
@@ -44,7 +44,7 @@ export default function Unauthenticated() {
               />
             </div>
 
-            <button type="button" className="bg-[#424242]" onClick={() => setIsLoggedIn(true)}>
+            <button type="button" className="bg-[#424242] text-white p-2" onClick={() => setIsLoggedIn(true)}>
               Enter
             </button>
           </form>

@@ -6,8 +6,8 @@ import "../../css/formView.css";
 import { AuthProvider } from "../../AuthContext";
 
 export const metadata: Metadata = {
-  title: "Resume",
-  description: "JSON to React Components Resume",
+  title: "MOMS Internship Tracker",
+  description: "Internship Tracker for keeping track of what jobs you've applied to.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
