@@ -82,11 +82,7 @@ export default function FormView() {
 
   return (
     <div className="min-h-screen w-full bg-blue-50 p-6">
-      <Nav
-        currentPage={pathName}
-        isLoggedIn={isLoggedIn}
-        onLogout={() => setIsLoggedIn(false)}
-      />
+      <Nav currentPage={pathName}/>
 
       {isLoggedIn ? (
         <div className="flex flex-col gap-6 mt-6">
