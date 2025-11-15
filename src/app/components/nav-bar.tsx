@@ -18,7 +18,6 @@ type Page = {
 const pages: Page[] = [
   { visibleName: "Home", link: "/", requiresLogin: false },
   { visibleName: "Item View", link: "/item-view", requiresLogin: true},
-  { visibleName: "Form View", link: "/form-view", requiresLogin: true},
 ];
 
 export default function Nav({ currentPage }: CurrentPage) {
