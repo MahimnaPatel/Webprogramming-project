@@ -18,7 +18,6 @@ type Page = {
 const pages: Page[] = [
   { visibleName: "Home", link: "/", requiresLogin: false },
   { visibleName: "Item View", link: "/item-view", requiresLogin: true },
-  { visibleName: "", link: "/", requiresLogin: false },
 ];
 
 export default function Nav({ currentPage }: CurrentPage) {
@@ -32,14 +31,14 @@ export default function Nav({ currentPage }: CurrentPage) {
           <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-blue-500 text-base text-white shadow-md">
             OT
           </span>
-          <span>Opportunity Tracker</span>
+          <span className="text-black">Opportunity Tracker</span>
         </li>
 
         <div className="flex items-center gap-5">
           {pages
             .filter((page) => {
-              if (page.requiresLogin && !isLoggedIn) return false;
-              return true;
+              if (page.requiresLogin && !isLoggedIn) { return false; }
+              else { return true; }
             })
             .map((page) => (
               <li key={page.visibleName || page.link}>
@@ -47,10 +46,8 @@ export default function Nav({ currentPage }: CurrentPage) {
                   href={page.link}
                   className={
                     page.link.toLowerCase() === currentPage.toLowerCase()
-                      ? "text-blue-300"
-                      : "text-white hover:text-blue-200"
-                  }
-                >
+                      ? "text-gray"
+                      : "text-black hover:text-blue-200"}>
                   {page.visibleName}
                 </Link>
               </li>
@@ -64,14 +61,14 @@ export default function Nav({ currentPage }: CurrentPage) {
                 setIsLoggedIn(false);
                 router.push("/unauthenticated");
               }}
-              className="rounded border border-white/40 px-3 py-1 hover:bg-white/10"
+              className="rounded border border-white/40 px-3 py-1 hover:bg-white/10 text-black"
             >
               Log Out
             </button>
           ) : (
             <Link
               href="/unauthenticated"
-              className="rounded border border-white/40 px-3 py-1 hover:bg-white/10"
+              className="rounded border border-white/40 px-3 py-1 hover:bg-white/10 text-black"
             >
               Login
             </Link>
