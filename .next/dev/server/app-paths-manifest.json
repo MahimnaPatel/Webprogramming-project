@@ -1,7 +1,0 @@
-{
-  "/_not-found/page": "app/_not-found/page.js",
-  "/form-view/page": "app/form-view/page.js",
-  "/item-view/page": "app/item-view/page.js",
-  "/page": "app/page.js",
-  "/unauthenticated/page": "app/unauthenticated/page.js"
-}

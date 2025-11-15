@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/css/nav.css"],"sourcesContent":["nav ul {\r\n  display: flex;                 \r\n  justify-content: space-around;\r\n  align-items: center;\r\n  list-style: none;\r\n  margin: 0;\r\n  padding: 0;\r\n}\r\n\r\nnav a {\r\n    color: white;\r\n    text-decoration: none;\r\n}\r\n\r\nnav a:hover {\r\n  color: lightgray;\r\n}\r\n\r\nnav {\r\n    background-color: black;\r\n    padding: 0.01;\r\n}"],"names":[],"mappings":"AAAA;;;;;;;;;AASA;;;;;AAKA;;;;AAIA"}}]
-}

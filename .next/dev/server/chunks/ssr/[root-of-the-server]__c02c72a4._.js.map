@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 13, "column": 0}, "map": {"version":3,"sources":["file:///Users/macguirereilley/group-project-moms/src/app/item-view/page.tsx"],"sourcesContent":["<div className=\"input_wrapper\">\n\n    <div className=\"input_container\">\n        <input \n            type=\"text\" \n            placeholder=\"Enter title...\" \n            className=\"text_input\"\n        />\n    </div>\n\n    <div className=\"input_container\">\n        <input \n            type=\"text\" \n            placeholder=\"Enter description...\" \n            className=\"text_input\"\n        />\n    </div>\n\n    <div className=\"status_text\">\n        <p>Status:</p>\n    </div>\n\n    <div className=\"input_container status_container\">\n        <input\n            type=\"text\" \n            placeholder=\"Enter status...\" \n            className=\"text_input status_box\"\n        />\n    </div>\n\n</div>\n"],"names":[],"mappings":";AAAA,QAAC;IAAI,WAAU;;sBAEX,QAAC;YAAI,WAAU;sBACX,cAAA,QAAC;gBACG,MAAK;gBACL,aAAY;gBACZ,WAAU;;;;;;;;;;;sBAIlB,QAAC;YAAI,WAAU;sBACX,cAAA,QAAC;gBACG,MAAK;gBACL,aAAY;gBACZ,WAAU;;;;;;;;;;;sBAIlB,QAAC;YAAI,WAAU;sBACX,cAAA,QAAC;0BAAE;;;;;;;;;;;sBAGP,QAAC;YAAI,WAAU;sBACX,cAAA,QAAC;gBACG,MAAK;gBACL,aAAY;gBACZ,WAAU","debugId":null}}]
-}
