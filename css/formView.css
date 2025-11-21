@@ -1,11 +1,44 @@
 .page-container {
   min-height: 100vh;
   display: flex;
+  justify-content: center;
+  background-color: #eff6ff;
+}
+
+.panel-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.panel {
+  background-color: rgba(128, 128, 128, 0.75);
+  display: flex;
+  justify-content: start;
+  align-items: stretch;
+  padding: 18px;
   flex-direction: column;
+  gap: 10px;
+  border-radius: 10px;
+
+  min-width: 85vw;
+  max-width: 85vw;
+
+  max-height: 70vh;
+  min-height: 70vh;
+  overflow-y: auto;
+}
+
+.search-bar {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
 }
 
 .page-container footer {
-  margin-top: 20px;;
+  margin-top: 20px;
 }
 
 .page-content {

@@ -18,6 +18,7 @@ type Page = {
 const pages: Page[] = [
   { visibleName: "Home", link: "/", requiresLogin: false },
   { visibleName: "Item View", link: "/item-view", requiresLogin: true },
+  { visibleName: "Search", link: "/form-view", requiresLogin: true },
 ];
 
 export default function Nav({ currentPage }: CurrentPage) {
@@ -27,7 +28,7 @@ export default function Nav({ currentPage }: CurrentPage) {
   return (
     <nav className="w-full border-b border-slate-800 bg-slate-900 text-white">
       <ul className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3 text-sm font-medium">
-        <li className="flex items-center gap-2 text-lg font-semibold tracking-wide">
+        <li className="flex items-center gap-3 text-lg font-semibold tracking-wide">
           <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-blue-500 text-base text-white shadow-md">
             OT
           </span>
