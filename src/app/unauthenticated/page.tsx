@@ -12,7 +12,7 @@ export default function Unauthenticated() {
   const { isLoggedIn, setIsLoggedIn } = useContext(AuthContext);
 
   return (
-    <div className="page-container bg-black">
+    <div className="bg-black">
       
       <Nav currentPage={pathName} />
 
