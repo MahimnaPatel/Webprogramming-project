@@ -4,55 +4,40 @@ import Nav from "../components/nav-bar";
 import Footer from "../components/footer";
 import { usePathname } from "next/navigation";
 import "../../../css/formView.css";
-import { useContext } from "react";
-import { AuthContext } from "../../../AuthContext";
+import Link from "next/link";
+import { useSession } from "next-auth/react";
 
 export default function Unauthenticated() {
   const pathName = usePathname();
-  const { isLoggedIn, setIsLoggedIn } = useContext(AuthContext);
+  const { data: session } = useSession();
+  const isLoggedIn = !!session?.user;
 
   return (
-    <div className="bg-black">
-      
+    <div className="bg-black min-h-screen flex flex-col">
       <Nav currentPage={pathName} />
 
-      <div className="page-content">
+      <div className="flex flex-1 items-center justify-center px-4">
         <section className="loginPanelContainer">
-          <form method="POST" action="" className="logInPanel">
+          <div className="logInPanel">
+            <h1 className="text-white text-xl pb-6">You are not logged in</h1>
 
-            <h1 className="text-white text-xl pb-10">Log In</h1>
-
-            <div className="loginTextBoxContainer">
-              <label htmlFor="username" className="text-white pb-4">Username:</label>
-              <input 
-                type="text"
-                id="username"
-                name="username"
-                required
-                className="bg-[#424242] text-white"
-              />
-            </div>
-
-            <div className="loginTextBoxContainer">
-              <label htmlFor="password" className="text-white pb-4">Password:</label>
-              <input
-                type="text"
-                id="password"
-                name="password"
-                required
-                className="bg-[#424242]"
-              />
-            </div>
-
-            <button type="button" className="bg-[#424242] text-white p-2" onClick={() => setIsLoggedIn(true)}>
-              Enter
-            </button>
-          </form>
+            {isLoggedIn ? (
+              <p className="text-white">You are already logged in.</p>
+            ) : (
+              <div className="flex flex-col gap-3 items-center">
+                <Link href="/login" className="bg-[#424242] text-white p-2 rounded w-full text-center">
+                  Go to Login
+                </Link>
+                <Link href="/signup" className="bg-[#424242] text-white p-2 rounded w-full text-center">
+                  Go to Signup
+                </Link>
+              </div>
+            )}
+          </div>
         </section>
       </div>
 
       <Footer />
-
     </div>
   );
 }

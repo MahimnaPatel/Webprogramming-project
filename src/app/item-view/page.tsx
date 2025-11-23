@@ -4,6 +4,7 @@ import { FormEvent, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useSession, signOut } from "next-auth/react";
 import Nav from "../components/nav-bar";
 
 type StatusValue = "applied" | "accepted" | "rejected" | "";
@@ -58,7 +59,8 @@ const blankForm: Item = {
 
 export default function FormView() {
   const pathName = usePathname();
-  const [isLoggedIn, setIsLoggedIn] = useState(true);
+  const { data: session } = useSession();
+  const isLoggedIn = !!session?.user;
   const [items, setItems] = useState<Item[]>(staticItems);
   const [formData, setFormData] = useState<Item>(blankForm);
 
@@ -90,7 +92,7 @@ export default function FormView() {
             <h1 className="text-2xl font-bold text-gray-900">Internship Finder</h1>
             <button
               className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition"
-              onClick={() => setIsLoggedIn(false)}
+              onClick={() => signOut({ callbackUrl: "/" })}
             >
               Logout
             </button>
@@ -217,17 +219,11 @@ export default function FormView() {
           </p>
           <div className="flex flex-col gap-3 sm:flex-row">
             <Link
-              href="/unauthenticated"
+              href="/login"
               className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition"
             >
               Go to Login
             </Link>
-            <button
-              className="px-4 py-2 border border-blue-600 text-blue-600 rounded-lg hover:bg-blue-50 transition"
-              onClick={() => setIsLoggedIn(true)}
-            >
-              View Demo Board
-            </button>
           </div>
         </div>
       )}

@@ -3,7 +3,7 @@ import "../../css/globals.css";
 import "../../css/nav.css";
 import "../../css/itemPage.css";
 import "../../css/formView.css";
-import { AuthProvider } from "../../AuthContext";
+import Providers from "./providers";
 
 export const metadata: Metadata = {
   title: "MOMS Internship Tracker",
@@ -12,10 +12,10 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <AuthProvider>
-      <html lang="en">
-        <body>{children}</body>
-      </html>
-    </AuthProvider>
+    <html lang="en">
+      <body>
+        <Providers>{children}</Providers>
+      </body>
+    </html>
   );
 }

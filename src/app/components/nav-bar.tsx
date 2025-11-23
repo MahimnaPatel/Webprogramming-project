@@ -1,9 +1,7 @@
 "use client"
 
 import Link from "next/link";
-import { useContext } from "react";
-import { AuthContext } from "../../../AuthContext";
-import { useRouter } from "next/navigation";
+import { useSession, signOut } from "next-auth/react";
 
 type CurrentPage = {
   currentPage: string;
@@ -22,20 +20,20 @@ const pages: Page[] = [
 ];
 
 export default function Nav({ currentPage }: CurrentPage) {
-  const { isLoggedIn, setIsLoggedIn } = useContext(AuthContext);
-  const router = useRouter();
+  const { data: session } = useSession();
+  const isLoggedIn = !!session?.user;
 
   return (
     <nav className="w-full border-b border-slate-800 bg-slate-900 text-white">
       <ul className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3 text-sm font-medium">
-        <li className="flex items-center gap-3 text-lg font-semibold tracking-wide">
+        <li className="nav-left text-lg font-semibold tracking-wide">
           <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-blue-500 text-base text-white shadow-md">
             OT
           </span>
-          <span className="text-black">Opportunity Tracker</span>
+          <span className="text-white">Opportunity Tracker</span>
         </li>
 
-        <div className="flex items-center gap-5">
+        <div className="nav-links">
           {pages
             .filter((page) => {
               if (page.requiresLogin && !isLoggedIn) { return false; }
@@ -55,12 +53,16 @@ export default function Nav({ currentPage }: CurrentPage) {
             ))}
         </div>
 
-        <li>
+        <li className="nav-right">
+          {isLoggedIn && (
+            <span className="text-white">
+              Welcome, {session?.user?.name || session?.user?.email}
+            </span>
+          )}
           {isLoggedIn ? (
             <button
               onClick={() => {
-                setIsLoggedIn(false);
-                router.push("/unauthenticated");
+                signOut({ callbackUrl: "/" });
               }}
               className="rounded border border-white/40 px-3 py-1 hover:bg-white/10 text-black"
             >
@@ -68,7 +70,7 @@ export default function Nav({ currentPage }: CurrentPage) {
             </button>
           ) : (
             <Link
-              href="/unauthenticated"
+              href="/login"
               className="rounded border border-white/40 px-3 py-1 hover:bg-white/10 text-black"
             >
               Login

@@ -8,8 +8,6 @@ import Footer from "./components/footer";
 
 
 import { usePathname } from "next/navigation";
-import { AuthProvider } from "../../AuthContext";
-
 export default function Home() {
     const pathName = usePathname();
    
