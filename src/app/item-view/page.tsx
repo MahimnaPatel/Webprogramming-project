@@ -224,12 +224,23 @@ const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
                         </p>
                       </div>
 
-                      <button
+                    <button
                         className="self-start px-3 py-1 text-xs font-medium text-red-600"
-                        onClick={() => setItems(items.filter((_, i) => i !== index))}
+                        onClick={async () => {
+                          if (!item._id) return;
+                        
+                          try {
+                            await fetch(`/api/items/${item._id}`, {
+                              method: "DELETE",
+                            });
+                            setItems((prev) => prev.filter((it) => it._id !== item._id));
+                          } catch (err) {
+                            console.error("Can't Delete Item:", err);
+                          }
+                        }}
                       >
                         Delete
-                      </button>
+                    </button>
                     </div>
                   </div>
                 ))
