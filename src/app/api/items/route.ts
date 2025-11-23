@@ -9,13 +9,34 @@ export async function GET(req: Request) {
   const email = searchParams.get("email");
 
   if (!email) {
-    return NextResponse.json({ message: "Missing email" }, { status: 400 });
+    return NextResponse.json({ message: "Enter Email" }, { status: 400 });
   }
 
-  try {
-    const items = await Item.find({ email });
-    return NextResponse.json(items, { status: 200 });
-  } catch (err) {
-    return NextResponse.json({ message: "Error fetching items" }, { status: 500 });
+  const items = await Item.find({ email });
+  return NextResponse.json(items, { status: 200 });
+}
+
+export async function POST(req: Request) {
+  await connectMongoDB();
+
+  const body = await req.json();
+  const { email, title, company, description, status, image } = body;
+
+  if (!email || !title || !company) {
+    return NextResponse.json(
+      { message: "Missing Something" },
+      { status: 400 }
+    );
   }
+
+  const newItem = await Item.create({
+    email,
+    title,
+    company,
+    description,
+    status,
+    image,
+  });
+
+  return NextResponse.json(newItem, { status: 201 });
 }
