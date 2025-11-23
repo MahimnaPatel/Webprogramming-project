@@ -1,6 +1,6 @@
 "use client";
 
-import { FormEvent, useState } from "react";
+import { FormEvent, useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -9,6 +9,8 @@ import Nav from "../components/nav-bar";
 
 type StatusValue = "applied" | "accepted" | "rejected" | "";
 type Item = {
+  _id?: string;
+  email?: string;
   title: string;
   company: string;
   description: string;
@@ -25,30 +27,6 @@ const getColorForStatus = (status: StatusValue) => {
 
 const bulldogImagePath = "/images/bulldog_glasses_red.jpg";
 
-const staticItems: Item[] = [
-  {
-    title: "UX Design Intern",
-    company: "Arcadia Labs",
-    description: "Support the design team with mockups and user testing.",
-    status: "applied",
-    image: bulldogImagePath,
-  },
-  {
-    title: "Marketing Associate",
-    company: "Summit Ventures",
-    description: "Coordinate campus marketing campaigns for a fintech startup.",
-    status: "accepted",
-    image: bulldogImagePath,
-  },
-  {
-    title: "Community Coordinator",
-    company: "Athens Cares",
-    description: "Plan nonprofit outreach events and manage volunteers.",
-    status: "rejected",
-    image: bulldogImagePath,
-  },
-];
-
 const blankForm: Item = {
   title: "",
   company: "",
@@ -61,8 +39,28 @@ export default function FormView() {
   const pathName = usePathname();
   const { data: session } = useSession();
   const isLoggedIn = !!session?.user;
-  const [items, setItems] = useState<Item[]>(staticItems);
+
+  const [items, setItems] = useState<Item[]>([]);
+  const [loading, setLoading] = useState(true);
   const [formData, setFormData] = useState<Item>(blankForm);
+
+
+  useEffect(() => {
+    if (!session?.user?.email) return;
+
+    const loadItems = async () => {
+      try {
+        const res = await fetch(`/api/items?email=${session.user.email}`);
+        const data = await res.json();
+        setItems(data);
+      } catch (err) {
+        console.error("Error loading items:", err);
+      }
+      setLoading(false);
+    };
+
+    loadItems();
+  }, [session]);
 
   const updateField =
     (field: keyof Item) =>
@@ -84,7 +82,7 @@ export default function FormView() {
 
   return (
     <div className="min-h-screen w-full bg-blue-50 p-6">
-      <Nav currentPage={pathName}/>
+      <Nav currentPage={pathName} />
 
       {isLoggedIn ? (
         <div className="flex flex-col gap-6 mt-6">
@@ -112,11 +110,12 @@ export default function FormView() {
               </button>
             </div>
 
+            {/* Form Fields */}
             <div className="grid gap-4 md:grid-cols-2">
               <div className="flex flex-col">
                 <label className="text-sm font-medium text-gray-700 mb-1">Title</label>
                 <input
-                  className="border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring focus:ring-blue-200"
+                  className="border border-gray-300 rounded-lg px-3 py-2"
                   placeholder="Frontend Developer"
                   value={formData.title}
                   onChange={updateField("title")}
@@ -126,7 +125,7 @@ export default function FormView() {
               <div className="flex flex-col">
                 <label className="text-sm font-medium text-gray-700 mb-1">Company Name</label>
                 <input
-                  className="border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring focus:ring-blue-200"
+                  className="border border-gray-300 rounded-lg px-3 py-2"
                   placeholder="Acme Corp"
                   value={formData.company}
                   onChange={updateField("company")}
@@ -136,7 +135,7 @@ export default function FormView() {
               <div className="flex flex-col">
                 <label className="text-sm font-medium text-gray-700 mb-1">Status</label>
                 <select
-                  className="border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring focus:ring-blue-200 text-gray-700"
+                  className="border border-gray-300 rounded-lg px-3 py-2"
                   value={formData.status}
                   onChange={updateField("status")}
                 >
@@ -150,7 +149,7 @@ export default function FormView() {
               <div className="flex flex-col">
                 <label className="text-sm font-medium text-gray-700 mb-1">Image URL</label>
                 <input
-                  className="border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring focus:ring-blue-200"
+                  className="border border-gray-300 rounded-lg px-3 py-2"
                   placeholder="/images/bulldog_glasses_red.jpg"
                   value={formData.image}
                   onChange={updateField("image")}
@@ -160,7 +159,7 @@ export default function FormView() {
               <div className="flex flex-col md:col-span-2">
                 <label className="text-sm font-medium text-gray-700 mb-1">Description</label>
                 <input
-                  className="border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring focus:ring-blue-200"
+                  className="border border-gray-300 rounded-lg px-3 py-2"
                   placeholder="Write short details about the role..."
                   value={formData.description}
                   onChange={updateField("description")}
@@ -169,62 +168,72 @@ export default function FormView() {
             </div>
           </form>
 
-          <div className="flex flex-wrap gap-4">
-            {items.map((item, index) => (
-              <div
-                key={`${item.title}-${index}`}
-                className="flex flex-col bg-white shadow-sm rounded-xl overflow-hidden w-[300px]"
-              >
-                <div className="relative h-36 w-full">
-                  <Image src={item.image} alt={item.title} fill sizes="300px" className="object-cover" />
-                </div>
-                <div className="flex flex-col justify-between p-4 h-[200px]">
-                  <div>
-                    <div className="flex justify-between items-start">
-                      <div>
-                        <h3 className="font-semibold text-gray-900">{item.title}</h3>
-                        <p className="text-sm text-gray-500">{item.company}</p>
-                      </div>
-                      <div className="flex items-center gap-2 text-xs text-gray-700 uppercase">
-                        <span
-                          className="inline-block w-3 h-3 rounded-full"
-                          style={{ backgroundColor: getColorForStatus(item.status) }}
-                        />
-                        <span>{item.status || "Pending"}</span>
-                      </div>
-                    </div>
-                    <p className="text-sm text-gray-600 mt-2">
-                      {item.description || "No description provided."}
-                    </p>
-                  </div>
-                  <button
-                    className="self-start px-3 py-1 text-xs font-medium text-red-600"
-                    onClick={() => setItems(items.filter((_, i) => i !== index))}
+          {loading ? (
+            <p className="text-gray-600">Loading your applications…</p>
+          ) : (
+            <div className="flex flex-wrap gap-4">
+              {items.length === 0 ? (
+                <p className="text-gray-500 text-sm">No applications found.</p>
+              ) : (
+                items.map((item, index) => (
+                  <div
+                    key={item._id || index}
+                    className="flex flex-col bg-white shadow-sm rounded-xl overflow-hidden w-[300px]"
                   >
-                    Delete
-                  </button>
-                </div>
-              </div>
-            ))}
-            {items.length === 0 && (
-              <p className="text-gray-500 text-sm">No applications yet. Add one above!</p>
-            )}
-          </div>
+                    <div className="relative h-36 w-full">
+                      <Image
+                        src={item.image}
+                        alt={item.title}
+                        fill
+                        sizes="300px"
+                        className="object-cover"
+                      />
+                    </div>
+                    <div className="flex flex-col justify-between p-4 h-[200px]">
+                      <div>
+                        <div className="flex justify-between items-start">
+                          <div>
+                            <h3 className="font-semibold text-gray-900">{item.title}</h3>
+                            <p className="text-sm text-gray-500">{item.company}</p>
+                          </div>
+                          <div className="flex items-center gap-2 text-xs text-gray-700 uppercase">
+                            <span
+                              className="inline-block w-3 h-3 rounded-full"
+                              style={{ backgroundColor: getColorForStatus(item.status) }}
+                            />
+                            <span>{item.status || "Pending"}</span>
+                          </div>
+                        </div>
+                        <p className="text-sm text-gray-600 mt-2">
+                          {item.description || "No description provided."}
+                        </p>
+                      </div>
+
+                      <button
+                        className="self-start px-3 py-1 text-xs font-medium text-red-600"
+                        onClick={() => setItems(items.filter((_, i) => i !== index))}
+                      >
+                        Delete
+                      </button>
+                    </div>
+                  </div>
+                ))
+              )}
+            </div>
+          )}
         </div>
       ) : (
         <div className="flex flex-col items-center justify-center gap-4 mt-20 text-center">
           <h2 className="text-2xl font-semibold text-gray-900">You are logged out</h2>
           <p className="text-gray-600 max-w-md">
-            Log in to review your saved opportunities, add new applications, or update their status.
+            Log in to review your saved opportunities or add new ones.
           </p>
-          <div className="flex flex-col gap-3 sm:flex-row">
-            <Link
-              href="/login"
-              className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition"
-            >
-              Go to Login
-            </Link>
-          </div>
+          <Link
+            href="/login"
+            className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition"
+          >
+            Go to Login
+          </Link>
         </div>
       )}
     </div>
