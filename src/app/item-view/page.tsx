@@ -68,17 +68,38 @@ export default function FormView() {
       setFormData((prev) => ({ ...prev, [field]: event.target.value }));
     };
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
-    if (!isLoggedIn) return;
+const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
+  event.preventDefault();
+  if (!isLoggedIn || !session?.user?.email) return;
 
-    if (!formData.title.trim() || !formData.company.trim()) {
-      return;
-    }
+  if (!formData.title.trim() || !formData.company.trim()) {
+    return;
+  }
 
-    setItems((prev) => [...prev, { ...formData }]);
+  try {
+    const res = await fetch("/api/items", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        email: session.user.email,
+        title: formData.title,
+        company: formData.company,
+        description: formData.description,
+        status: formData.status,
+        image: formData.image,
+      }),
+    });
+
+    const newItem = await res.json();
+
+    setItems((prev) => [...prev, newItem]);
+
     setFormData(blankForm);
-  };
+  } catch (err) {
+    console.error("Error Couldn't Add Job:", err);
+  }
+};
+
 
   return (
     <div className="min-h-screen w-full bg-blue-50 p-6">
@@ -110,7 +131,6 @@ export default function FormView() {
               </button>
             </div>
 
-            {/* Form Fields */}
             <div className="grid gap-4 md:grid-cols-2">
               <div className="flex flex-col">
                 <label className="text-sm font-medium text-gray-700 mb-1">Title</label>
