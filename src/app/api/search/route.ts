@@ -1,4 +1,8 @@
+import connectMongoDB from "../../../../config/mongodb";
+
 export async function GET(req: Request) {
+  await connectMongoDB();
+
   const { searchParams } = new URL(req.url);
 
   const query = searchParams.get("query") || "";

@@ -6,6 +6,7 @@ import Link from "next/link";
 import Footer from "./components/footer";
 
 
+
 import { usePathname } from "next/navigation";
 import { AuthProvider } from "../../AuthContext";
 
