@@ -45,8 +45,8 @@ export default function Nav({ currentPage }: CurrentPage) {
                   href={page.link}
                   className={
                     page.link.toLowerCase() === currentPage.toLowerCase()
-                      ? "text-gray"
-                      : "text-black hover:text-blue-200"}>
+                      ? "text-blue-300 font-semibold"
+                      : "text-white hover:text-blue-200 px-3 py-1"}>
                   {page.visibleName}
                 </Link>
               </li>
@@ -55,7 +55,7 @@ export default function Nav({ currentPage }: CurrentPage) {
 
         <li className="nav-right">
           {isLoggedIn && (
-            <span className="text-white">
+            <span className="text-white mr-4">
               Welcome, {session?.user?.name || session?.user?.email}
             </span>
           )}
@@ -64,14 +64,14 @@ export default function Nav({ currentPage }: CurrentPage) {
               onClick={() => {
                 signOut({ callbackUrl: "/" });
               }}
-              className="rounded border border-white/40 px-3 py-1 hover:bg-white/10 text-black"
+              className="rounded border border-white/40 px-3 py-1 hover:bg-white/10 text-white"
             >
               Log Out
             </button>
           ) : (
             <Link
               href="/login"
-              className="rounded border border-white/40 px-3 py-1 hover:bg-white/10 text-black"
+              className="rounded border border-white/40 px-3 py-1 hover:bg-white/10 text-white"
             >
               Login
             </Link>
