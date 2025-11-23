@@ -20,7 +20,7 @@ const LoginForm = () => {
       return;
     }
 
-    router.push("/");
+    router.push("/item-view");
     router.refresh();
   }
 
@@ -53,8 +53,7 @@ const LoginForm = () => {
 
         <button
           type="submit"
-          className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded transition"
-        >
+          className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded transition">
           Enter
         </button>
 

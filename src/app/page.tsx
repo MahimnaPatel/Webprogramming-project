@@ -7,9 +7,13 @@ import Footer from "./components/footer";
 
 
 
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
+import { useSession } from "next-auth/react";
 export default function Home() {
     const pathName = usePathname();
+  const router = useRouter();
+  const { data: session } = useSession();
+  const isLoggedIn = !!session?.user;
    
 
 
@@ -26,9 +30,9 @@ export default function Home() {
             you stay organized with applications, interviews, and offers.
           </p>
 
-          <Link href="/unauthenticated" className="splash-button">
+          <button type="button" onClick={() => router.push(isLoggedIn ? "/item-view" : "/login")} className="splash-button">
             Get Started
-          </Link>
+          </button>
         </div>
           <Footer />
       </div>
