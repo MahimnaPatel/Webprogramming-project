@@ -69,10 +69,7 @@ export default function Nav({ currentPage }: CurrentPage) {
               Log Out
             </button>
           ) : (
-            <Link
-              href="/login"
-              className="rounded border border-white/40 px-3 py-1 hover:bg-white/10 text-white"
-            >
+            <Link href="/login" className="rounded border border-white/40 px-3 py-1 hover:bg-white/10 text-white">
               Login
             </Link>
           )}
