@@ -241,6 +241,44 @@ const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
                       >
                         Delete
                     </button>
+
+                    <button
+                      className="self-start px-3 py-1 text-xs font-medium text-red-600"
+                      onClick={async () => {
+                        const newTitle = prompt("New title:", item.title);
+                        if (newTitle === null) return;
+                        const newCompany = prompt("New company:", item.company);
+                        if (newCompany === null) return;
+                        const newDescription = prompt("New description:", item.description);
+                        if (newDescription === null) return;
+                        const newStatus = prompt(
+                          "New status (applied, accepted, rejected):",
+                          item.status
+                        );
+                        if (newStatus === null) return;
+                        const newImage = prompt("New image URL:", item.image);
+                        if (newImage === null) return;
+                        const res = await fetch(`/api/items/update?id=${item._id}`, {
+                          method: "PUT",
+                          headers: { "Content-Type": "application/json" },
+                          body: JSON.stringify({
+                            title: newTitle,
+                            company: newCompany,
+                            description: newDescription,
+                            status: newStatus,
+                            image: newImage,
+                          }),
+                        });
+                        const data = await res.json();
+                        setItems((prev) =>
+                          prev.map((i) => (i._id === item._id ? data.item : i))
+                        );
+                      }}
+                    >
+                      Edit
+                    </button>
+
+
                     </div>
                   </div>
                 ))
