@@ -6,6 +6,9 @@
 This repository represents the culminating project for CSCI 4300 – Web Programming at UGA.  
 Our team collaboratively designed, developed, and deployed this full-stack web application using React + Next.js, Node.js and MongoDB. 
 
+## Description
+- Website that lets you save jobs and internships you applied for as well as look up current ones out there. They do save on your account when you log in and you can edit them.
+
 ---
 
 ## Our Team - Group_Name_Here 
@@ -98,3 +101,4 @@ User
 
 ## Acknowledgements
 - kudos to ....
+
