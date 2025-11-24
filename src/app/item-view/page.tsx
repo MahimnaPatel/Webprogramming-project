@@ -218,9 +218,7 @@ const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
                         </p>
                       </div>
 
-                    <button
-                        className="self-start px-3 py-1 text-xs font-medium text-red-600"
-                        onClick={async () => {
+                    <button className="self-start px-3 py-1 text-xs font-medium text-red-600" onClick={async () => {
                           if (!item._id) return;
                         
                           try {
@@ -284,9 +282,7 @@ const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
           <p className="text-gray-600 max-w-md">
             Log in to review your saved opportunities or add new ones.
           </p>
-          <Link
-            href="/login"
-            className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition"
+          <Link href="/login" className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition"
           >
             Go to Login
           </Link>
