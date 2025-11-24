@@ -230,7 +230,7 @@ const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
                           if (!item._id) return;
                         
                           try {
-                            await fetch(`/api/items/${item._id}`, {
+                            await fetch(`/api/items/delete?id=${item._id}`, {
                               method: "DELETE",
                             });
                             setItems((prev) => prev.filter((it) => it._id !== item._id));
