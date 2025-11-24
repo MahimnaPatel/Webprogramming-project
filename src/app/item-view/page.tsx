@@ -241,6 +241,27 @@ const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
                       >
                         Delete
                     </button>
+
+                    <button
+                      className="self-start px-3 py-1 text-xs font-medium text-red-600"
+                      onClick={async () => {
+                        const newTitle = prompt("Enter a new title:", item.title);
+                        if (!newTitle || newTitle.trim() === "") return;
+                      
+                        const res = await fetch(`/api/items/update?id=${item._id}`, {
+                          method: "PUT",
+                          headers: { "Content-Type": "application/json" },
+                          body: JSON.stringify({ title: newTitle })
+                        });
+                        const data = await res.json();
+                        setItems(prev =>
+                          prev.map(i => i._id === item._id ? data.item : i)
+                        );
+                      }}
+                    >
+                      Edit
+                    </button>
+
                     </div>
                   </div>
                 ))
