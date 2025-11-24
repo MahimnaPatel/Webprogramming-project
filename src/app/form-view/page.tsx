@@ -49,5 +49,6 @@ export default function FormView() {
                 </div>
             </div>
         </div>
+        <Footer />
     </div>)
 }

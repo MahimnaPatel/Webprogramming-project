@@ -6,6 +6,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useSession, signOut } from "next-auth/react";
 import Nav from "../components/nav-bar";
+import Footer from "../components/footer";
 
 type StatusValue = "applied" | "accepted" | "rejected" | "";
 type Item = {
@@ -291,6 +292,7 @@ const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
           </Link>
         </div>
       )}
+      <Footer />
     </div>
   );
 }
