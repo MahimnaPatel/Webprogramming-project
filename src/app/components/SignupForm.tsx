@@ -74,10 +74,7 @@ const SignupForm = () => {
           />
         </div>
 
-        <button
-          type="submit"
-          className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded transition"
-        >
+        <button type="submit" className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded transition">
           Signup
         </button>
 

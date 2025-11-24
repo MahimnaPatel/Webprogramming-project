@@ -33,6 +33,7 @@
     "@testing-library/react": "^16.0.0",
     "@types/bcrypt": "^6.0.0",
     "@types/jest": "^29.5.12",
+    "@types/mongoose": "^5.11.96",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",

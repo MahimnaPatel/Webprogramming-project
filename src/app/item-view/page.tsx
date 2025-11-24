@@ -118,10 +118,7 @@ const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
           >
             <div className="flex justify-between items-center">
               <h2 className="text-lg font-semibold text-gray-800">New Application</h2>
-              <button
-                type="submit"
-                className="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition"
-              >
+              <button type="submit" className="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition">
                 Add
               </button>
             </div>
@@ -139,9 +136,7 @@ const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
 
               <div className="flex flex-col">
                 <label className="text-sm font-medium text-gray-700 mb-1">Company Name</label>
-                <input
-                  className="border border-gray-300 rounded-lg px-3 py-2"
-                  placeholder="Acme Corp"
+                <input className="border border-gray-300 rounded-lg px-3 py-2" placeholder="Acme Corp"
                   value={formData.company}
                   onChange={updateField("company")}
                 />
@@ -163,8 +158,7 @@ const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
 
               <div className="flex flex-col">
                 <label className="text-sm font-medium text-gray-700 mb-1">Image URL</label>
-                <input
-                  className="border border-gray-300 rounded-lg px-3 py-2"
+                <input className="border border-gray-300 rounded-lg px-3 py-2"
                   placeholder="/images/bulldog_glasses_red.jpg"
                   value={formData.image}
                   onChange={updateField("image")}
@@ -173,8 +167,7 @@ const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
 
               <div className="flex flex-col md:col-span-2">
                 <label className="text-sm font-medium text-gray-700 mb-1">Description</label>
-                <input
-                  className="border border-gray-300 rounded-lg px-3 py-2"
+                <input className="border border-gray-300 rounded-lg px-3 py-2"
                   placeholder="Write short details about the role..."
                   value={formData.description}
                   onChange={updateField("description")}
@@ -242,9 +235,7 @@ const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
                         Delete
                     </button>
 
-                    <button
-                      className="self-start px-3 py-1 text-xs font-medium text-red-600"
-                      onClick={async () => {
+                    <button className="self-start px-3 py-1 text-xs font-medium text-red-600" onClick={async () => {
                         const newTitle = prompt("New title:", item.title);
                         if (newTitle === null) return;
                         const newCompany = prompt("New company:", item.company);

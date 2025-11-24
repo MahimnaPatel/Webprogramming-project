@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   description: "Internship Tracker for keeping track of what jobs you've applied to.",
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({children}: {children: React.ReactNode }) {
   return (
     <html lang="en">
       <body>

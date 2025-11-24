@@ -25,15 +25,11 @@ export default function Unauthenticated() {
               <p className="text-white">You are already logged in.</p>
             ) : (
               <div className="flex flex-col gap-3 items-center">
-                <Link
-                  href="/login"
-                  className="w-full text-center px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded transition"
+                <Link href="/login" className="w-full text-center px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded transition"
                 >
                   Go to Login
                 </Link>
-                <Link
-                  href="/signup"
-                  className="w-full text-center px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded transition"
+                <Link href="/signup" className="w-full text-center px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded transition"
                 >
                   Go to Signup
                 </Link>

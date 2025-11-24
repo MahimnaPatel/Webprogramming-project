@@ -24,13 +24,10 @@ export default function FormView() {
                 <div className="panel">
                     <h2 className="text-white text-4xl font-bold">Search for Internships</h2>
                     <div className="search-bar">
-                        <button
-                            className="rounded border border-white/40 px-3 py-1 hover:bg-white/10 text-black"
-                            onClick={handleSearch}>
+                        <button className="rounded border border-white/40 px-3 py-1 hover:bg-white/10 text-black" onClick={handleSearch}>
                             Search
                         </button>
-                        <input type="text"
-                            className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                        <input type="text" className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
                             placeholder="Search"
                             value={searchTerms}
                             onChange={(e) => setSearchTerms(e.target.value)}/>
@@ -43,11 +40,7 @@ export default function FormView() {
                             <p className="text-sm text-gray-300">{job.company?.display_name}</p>
                             <p className="text-sm text-gray-400">{job.location?.display_name}</p>
                             <p className="mt-2 text-gray-200 line-clamp-3">{job.description}</p>
-                            <a
-                            href={job.redirect_url}
-                            target="_blank"
-                            className="text-blue-400 underline mt-2 inline-block"
-                            >
+                            <a href={job.redirect_url} target="_blank" className="text-blue-400 underline mt-2 inline-block">
                             View Job
                             </a>
                         </div>

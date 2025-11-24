@@ -41,9 +41,7 @@ export default function Nav({ currentPage }: CurrentPage) {
             })
             .map((page) => (
               <li key={page.visibleName || page.link}>
-                <Link
-                  href={page.link}
-                  className={
+                <Link href={page.link} className={
                     page.link.toLowerCase() === currentPage.toLowerCase()
                       ? "text-blue-300 font-semibold"
                       : "text-white hover:text-blue-200 px-3 py-1"}>

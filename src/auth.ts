@@ -17,7 +17,7 @@ const handler = NextAuth({
         if (!credentials?.email || !credentials?.password) return null;
 
         await connectMongoDB();
-        const user = (await User.findOne({ email: credentials.email })) as any;
+        const user = await (User as any).findOne({ email: credentials.email }) as any;
         if (!user) return null;
 
         const isMatch = await bcrypt.compare(credentials.password, user.password);
